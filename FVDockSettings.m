@@ -158,7 +158,7 @@ FVDockLabel (NSRect frame, NSString *text)
   CGFloat tick = 14; /* a slider's end labels, in the 10-point font */
 
   NSTextField *label = FVDockLabel (NSMakeRect (FVBoxInset, y, labelWidth, FVFieldHeight),
-                                    @"Size:");
+                                    NSLocalizedString(@"Size:", nil));
   [label setAlignment:NSRightTextAlignment];
   [view addSubview:label];
   sizeSlider = [self sliderWithFrame:NSMakeRect (x, y, width, FVFieldHeight) min:0.5 max:1.5];
@@ -171,7 +171,7 @@ FVDockLabel (NSRect frame, NSString *text)
   [view addSubview:large];
 
   y -= tick + FVStackGap + FVFieldHeight;
-  magnifyCheckbox = [self checkboxWithTitle:@"Magnification:"
+  magnifyCheckbox = [self checkboxWithTitle:NSLocalizedString(@"Magnification:", nil)
                                       frame:NSMakeRect (FVBoxInset, y + 2, labelWidth,
                                                         FVCheckHeight)
                                      action:@selector (choose:)];
@@ -187,7 +187,7 @@ FVDockLabel (NSRect frame, NSString *text)
   [view addSubview:resetButton];
 
   y -= FVGroupGap + FVFieldHeight;
-  label = FVDockLabel (NSMakeRect (FVBoxInset, y, labelWidth, FVFieldHeight), @"Dots:");
+  label = FVDockLabel (NSMakeRect (FVBoxInset, y, labelWidth, FVFieldHeight), NSLocalizedString(@"Dots:", nil));
   [label setAlignment:NSRightTextAlignment];
   [view addSubview:label];
   dotsPopUp = [[NSPopUpButton alloc] initWithFrame:NSMakeRect (x, y, width, FVFieldHeight)

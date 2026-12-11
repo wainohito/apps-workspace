@@ -617,7 +617,7 @@ FVLabel (NSRect frame, NSString *text)
   y -= step;
   windowStylePopUp = [self popUpForKey:FVWindowStyleKey label:NSLocalizedString(@"Window style:", nil) row:y];
   y -= step;
-  appearancePopUp = [self popUpForKey:FVAppearanceKey label:@"Appearance:" row:y];
+  appearancePopUp = [self popUpForKey:FVAppearanceKey label:NSLocalizedString(@"Appearance:", nil) row:y];
   y -= step;
   desktopIconsPopUp = [self popUpForKey:FVDesktopIconsKey label:NSLocalizedString(@"Desktop icons:", nil) row:y];
 

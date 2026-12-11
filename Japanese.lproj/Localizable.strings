@@ -1,1323 +1,1353 @@
-/* src/apps-workspace/FVApplication.m:136, src/apps-workspace/FVApplication.m:329 */
+/* FVApplication.m:136, FVApplication.m:329 */
 "Window" = "ウインドウ";
 
-/* src/apps-workspace/FVApplication.m:228, src/apps-workspace/FVApplication.m:282, src/apps-workspace/FVDesktop.m:1385, src/apps-workspace/FVEject.m:147, src/apps-workspace/FVOperations.m:60, src/apps-workspace/FVWindow.m:3480, src/apps-workspace/FVWindow.m:3704, src/apps-workspace/FVWindow.m:3826 */
+/* FVApplication.m:282, FVDesktop.m:1385, FVEject.m:147, FVOperations.m:60, FVWindow.m:3480, FVWindow.m:3704, FVWindow.m:3826 */
 "Workspace" = "Workspace";
 
-/* src/apps-workspace/FVApplication.m:283 */
+/* FVApplication.m:283 */
 "About Workspace" = "Workspace について";
 
-/* src/apps-workspace/FVApplication.m:286 */
+/* FVApplication.m:286 */
 "Preferences…" = "環境設定...";
 
-/* src/apps-workspace/FVApplication.m:289, src/apps-workspace/FVApplication.m:300, src/apps-workspace/FVDesktop.m:1080, src/apps-workspace/FVModel.m:419, src/apps-workspace/FVPanels.m:434, src/apps-workspace/FVWindow.m:3402 */
+/* FVApplication.m:289, FVApplication.m:300, FVDesktop.m:1080, FVModel.m:419, FVPanels.m:434, FVWindow.m:3402 */
 "File" = "ファイル";
 
-/* src/apps-workspace/FVApplication.m:290 */
+/* FVApplication.m:290 */
 "New Window" = "新規ウインドウ";
 
-/* src/apps-workspace/FVApplication.m:290, src/apps-workspace/FVDesktop.m:1083, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVPanels.m:815, src/apps-workspace/FVWindow.m:960, src/apps-workspace/FVWindow.m:2513, src/apps-workspace/FVWindow.m:3405, src/apps-workspace/FVWindow.m:3414, src/apps-workspace/FVWindow.m:3422 */
+/* FVApplication.m:290, FVDesktop.m:1083, FVDesktop.m:1089, FVPanels.m:815, FVWindow.m:960, FVWindow.m:2513, FVWindow.m:3405, FVWindow.m:3414, FVWindow.m:3422 */
 "Open" = "開く";
 
-/* src/apps-workspace/FVApplication.m:290, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVWindow.m:3405 */
+/* FVApplication.m:290, FVDesktop.m:1089, FVWindow.m:3405 */
 "Open With…" = "このアプリケーションで開く...";
 
-/* src/apps-workspace/FVApplication.m:291 */
+/* FVApplication.m:291 */
 "Open Folder in New Window" = "フォルダを新規ウインドウで開く";
 
-/* src/apps-workspace/FVApplication.m:291, src/apps-workspace/FVWindow.m:3406 */
+/* FVApplication.m:291, FVWindow.m:3406 */
 "Show Package Contents" = "パッケージの内容を表示";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVDesktop.m:1062, src/apps-workspace/FVWindow.m:3449, src/apps-workspace/FVWindow.m:3824 */
+/* FVApplication.m:292, FVDesktop.m:1062, FVWindow.m:3449, FVWindow.m:3824 */
 "New Folder" = "新規フォルダ";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVWindow.m:3406, src/apps-workspace/FVWindow.m:3823 */
+/* FVApplication.m:292, FVDesktop.m:1089, FVWindow.m:3406, FVWindow.m:3823 */
 "Rename" = "名前変更";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVApplication.m:306, src/apps-workspace/FVWindow.m:3414 */
+/* FVApplication.m:292, FVApplication.m:306, FVWindow.m:3414 */
 "Delete Permanently…" = "完全に削除...";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVDesktop.m:1084, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVWindow.m:3406, src/apps-workspace/FVWindow.m:3414, src/apps-workspace/FVWindow.m:3422 */
+/* FVApplication.m:292, FVDesktop.m:1084, FVDesktop.m:1089, FVWindow.m:3406, FVWindow.m:3414, FVWindow.m:3422 */
 "Get Info" = "情報を見る";
 
-/* src/apps-workspace/FVApplication.m:293, src/apps-workspace/FVApplication.m:300, src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVWindow.m:3407 */
+/* FVApplication.m:293, FVApplication.m:300, FVDesktop.m:1090, FVWindow.m:3407 */
 "Add to Favorites" = "お気に入りに追加";
 
-/* src/apps-workspace/FVApplication.m:293, src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVWindow.m:3406 */
+/* FVApplication.m:293, FVDesktop.m:1090, FVWindow.m:3406 */
 "Add to Dock" = "Dock に追加";
 
-/* src/apps-workspace/FVApplication.m:293 */
+/* FVApplication.m:293 */
 "Close" = "閉じる";
 
-/* src/apps-workspace/FVApplication.m:303 */
+/* FVApplication.m:303 */
 "Edit" = "編集";
 
-/* src/apps-workspace/FVApplication.m:304 */
+/* FVApplication.m:304 */
 "Undo Last Safe Operation" = "直前の安全な操作を取り消す";
 
-/* src/apps-workspace/FVApplication.m:304 */
+/* FVApplication.m:304 */
 "Cut" = "カット";
 
-/* src/apps-workspace/FVApplication.m:304, src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVPanels.m:513, src/apps-workspace/FVWindow.m:3407, src/apps-workspace/FVWindow.m:3822 */
+/* FVApplication.m:304, FVDesktop.m:1090, FVPanels.m:513, FVWindow.m:3407, FVWindow.m:3822 */
 "Copy" = "コピー";
 
-/* src/apps-workspace/FVApplication.m:304 */
+/* FVApplication.m:304 */
 "Paste" = "ペースト";
 
-/* src/apps-workspace/FVApplication.m:305 */
+/* FVApplication.m:305 */
 "Select All" = "すべてを選択";
 
-/* src/apps-workspace/FVApplication.m:305 */
+/* FVApplication.m:305 */
 "Copy Path" = "パスをコピー";
 
-/* src/apps-workspace/FVApplication.m:305, src/apps-workspace/FVDesktop.m:1091, src/apps-workspace/FVWindow.m:3407, src/apps-workspace/FVWindow.m:3822 */
+/* FVApplication.m:305, FVDesktop.m:1091, FVWindow.m:3407, FVWindow.m:3822 */
 "Duplicate" = "複製";
 
-/* src/apps-workspace/FVApplication.m:305 */
+/* FVApplication.m:305 */
 "Move To…" = "移動先...";
 
-/* src/apps-workspace/FVApplication.m:306, src/apps-workspace/FVDesktop.m:1091, src/apps-workspace/FVWindow.m:3407, src/apps-workspace/FVWindow.m:3823 */
+/* FVApplication.m:306, FVDesktop.m:1091, FVWindow.m:3407, FVWindow.m:3823 */
 "Move to Trash" = "ごみ箱に入れる";
 
-/* src/apps-workspace/FVApplication.m:306, src/apps-workspace/FVWindow.m:3415, src/apps-workspace/FVWindow.m:3445 */
+/* FVApplication.m:306, FVWindow.m:3415, FVWindow.m:3445 */
 "Empty Trash…" = "ごみ箱を空にする...";
 
-/* src/apps-workspace/FVApplication.m:307 */
+/* FVApplication.m:307 */
 "Cancel Work" = "作業を中止";
 
-/* src/apps-workspace/FVApplication.m:312 */
+/* FVApplication.m:312 */
 "View" = "表示";
 
-/* src/apps-workspace/FVApplication.m:313, src/apps-workspace/FVWindow.m:1501 */
+/* FVApplication.m:313, FVWindow.m:1501 */
 "List" = "リスト";
 
-/* src/apps-workspace/FVApplication.m:313, src/apps-workspace/FVWindow.m:1502 */
+/* FVApplication.m:313, FVWindow.m:1502 */
 "Columns" = "列";
 
-/* src/apps-workspace/FVApplication.m:313, src/apps-workspace/FVWindow.m:1503 */
+/* FVApplication.m:313, FVWindow.m:1503 */
 "Icons" = "アイコン";
 
-/* src/apps-workspace/FVApplication.m:313 */
+/* FVApplication.m:313 */
 "Larger Icons" = "アイコンを大きく";
 
-/* src/apps-workspace/FVApplication.m:314 */
+/* FVApplication.m:314 */
 "Smaller Icons" = "アイコンを小さく";
 
-/* src/apps-workspace/FVApplication.m:314 */
+/* FVApplication.m:314 */
 "Show Hidden Files" = "隠しファイルを表示";
 
-/* src/apps-workspace/FVApplication.m:314 */
+/* FVApplication.m:314 */
 "Folders First" = "フォルダを先頭に";
 
-/* src/apps-workspace/FVApplication.m:315, src/apps-workspace/FVWindow.m:1499 */
+/* FVApplication.m:315, FVWindow.m:1499 */
 "Refresh" = "更新";
 
-/* src/apps-workspace/FVApplication.m:315, src/apps-workspace/FVWindow.m:1515 */
+/* FVApplication.m:315, FVWindow.m:1515 */
 "Search" = "検索";
 
-/* src/apps-workspace/FVApplication.m:320, src/apps-workspace/FVApplication.m:327, src/apps-workspace/FVWindow.m:730 */
+/* FVApplication.m:320, FVApplication.m:327, FVWindow.m:730 */
 "Go" = "移動";
 
-/* src/apps-workspace/FVApplication.m:321, src/apps-workspace/FVWindow.m:1495 */
+/* FVApplication.m:321, FVWindow.m:1495 */
 "Back" = "戻る";
 
-/* src/apps-workspace/FVApplication.m:321, src/apps-workspace/FVWindow.m:1496 */
+/* FVApplication.m:321, FVWindow.m:1496 */
 "Forward" = "進む";
 
-/* src/apps-workspace/FVApplication.m:321 */
+/* FVApplication.m:321 */
 "Parent Folder" = "親フォルダ";
 
-/* src/apps-workspace/FVApplication.m:321, src/apps-workspace/FVWindow.m:1498 */
+/* FVApplication.m:321, FVWindow.m:1498 */
 "Home" = "ホーム";
 
-/* src/apps-workspace/FVApplication.m:322 */
+/* FVApplication.m:322 */
 "Go to Folder…" = "フォルダへ移動...";
 
-/* src/apps-workspace/FVApplication.m:322, src/apps-workspace/FVApplication.m:327, src/apps-workspace/FVRewind.m:1449, src/apps-workspace/FVRewind.m:1453, src/apps-workspace/FVRewind.m:1460, src/apps-workspace/FVWindow.m:1506 */
+/* FVApplication.m:322, FVApplication.m:327, FVRewind.m:1449, FVRewind.m:1453, FVRewind.m:1460, FVWindow.m:1506 */
 "Rewind" = "Rewind";
 
-/* src/apps-workspace/FVApplication.m:329 */
+/* FVApplication.m:329 */
 "Minimize" = "最小化";
 
-/* src/apps-workspace/FVApplication.m:334 */
+/* FVApplication.m:334 */
 "Help" = "ヘルプ";
 
-/* src/apps-workspace/FVApplication.m:334 */
+/* FVApplication.m:334 */
 "Workspace Help" = "Workspace ヘルプ";
 
-/* src/apps-workspace/FVApplication.m:551 */
+/* FVApplication.m:551 */
 "Preferences" = "環境設定";
 
-/* src/apps-workspace/FVApplication.m:569 */
+/* FVApplication.m:569 */
 "Show thumbnails" = "サムネールを表示";
 
-/* src/apps-workspace/FVApplication.m:578 */
+/* FVApplication.m:578 */
 "Show hidden files and directories" = "隠しファイルとディレクトリを表示";
 
-/* src/apps-workspace/FVApplication.m:586 */
+/* FVApplication.m:586 */
 "Changes apply to all open windows." = "変更は開いているすべてのウインドウに適用されます。";
 
-/* src/apps-workspace/FVApplication.m:593, src/apps-workspace/FVApplication.m:594 */
+/* FVApplication.m:594 */
 "General" = "一般";
 
-/* src/apps-workspace/FVApplication.m:598, src/apps-workspace/FVApplication.m:599, src/apps-workspace/FVDesktop.m:1061, src/apps-workspace/FVDesktop.m:1221, src/apps-workspace/FVDesktop.m:1266 */
+/* FVApplication.m:599, FVDesktop.m:1061, FVDesktop.m:1221, FVDesktop.m:1266 */
 "Desktop" = "デスクトップ";
 
-/* src/apps-workspace/FVApplication.m:603, src/apps-workspace/FVApplication.m:604 */
+/* FVApplication.m:604 */
 "Dock" = "Dock";
 
-/* src/apps-workspace/FVApplication.m:608, src/apps-workspace/FVApplication.m:609, src/apps-workspace/FVApplication.m:650 */
+/* FVApplication.m:609 */
 "Background" = "背景";
 
-/* src/apps-workspace/FVBackgroundSettings.m:186 */
+/* FVBackgroundSettings.m:186 */
 "Desktop background:" = "デスクトップの背景:";
 
-/* src/apps-workspace/FVBackgroundSettings.m:218 */
+/* FVBackgroundSettings.m:208 */
+"Speed:" = "速度:";
+
+/* FVBackgroundSettings.m:218 */
 "Slow" = "遅く";
 
-/* src/apps-workspace/FVBackgroundSettings.m:221 */
+/* FVBackgroundSettings.m:221 */
 "Fast" = "速く";
 
-/* src/apps-workspace/FVBackgroundSettings.m:230 */
+/* FVBackgroundSettings.m:230 */
 "Show on every display" = "すべてのディスプレイに表示";
 
-/* src/apps-workspace/FVBackgroundSettings.m:238 */
+/* FVBackgroundSettings.m:238 */
 "Options…" = "オプション...";
 
-/* src/apps-workspace/FVBackgroundSettings.m:267 */
+/* FVBackgroundSettings.m:246 */
+"Color:" = "カラー:";
+
+/* FVBackgroundSettings.m:267 */
 "Backgrounds are InnerSpace modules, installed in\nLibrary/InnerSpace. Changes apply at once." = "背景は InnerSpace モジュールで、Library/InnerSpace に\nインストールされています。変更はすぐに適用されます。";
 
-/* src/apps-workspace/FVBackgroundSettings.m:326 */
+/* FVBackgroundSettings.m:326 */
 "Color in Light:" = "ライトのカラー:";
 
-/* src/apps-workspace/FVBackgroundSettings.m:326 */
+/* FVBackgroundSettings.m:326 */
 "Color in Dark:" = "ダークのカラー:";
 
-/* src/apps-workspace/FVDesktop.m:1063, src/apps-workspace/FVWindow.m:3451 */
+/* FVDesktop.m:1063, FVWindow.m:3451 */
 "Paste Item" = "項目をペースト";
 
-/* src/apps-workspace/FVDesktop.m:1064 */
+/* FVDesktop.m:1064 */
 "Clean Up" = "整頓";
 
-/* src/apps-workspace/FVDesktop.m:1065, src/apps-workspace/FVDesktop.m:1070 */
+/* FVDesktop.m:1065, FVDesktop.m:1070 */
 "Sort By" = "並べ替え";
 
-/* src/apps-workspace/FVDesktop.m:1066, src/apps-workspace/FVWindow.m:1565 */
+/* FVDesktop.m:1066, FVWindow.m:1565 */
 "Name" = "名前";
 
-/* src/apps-workspace/FVDesktop.m:1067, src/apps-workspace/FVWindow.m:1565 */
+/* FVDesktop.m:1067, FVWindow.m:1565 */
 "Kind" = "種類";
 
-/* src/apps-workspace/FVDesktop.m:1068 */
+/* FVDesktop.m:1068 */
 "Date Modified" = "変更日";
 
-/* src/apps-workspace/FVDesktop.m:1071 */
+/* FVDesktop.m:1071 */
 "Change Background…" = "背景を変更...";
 
-/* src/apps-workspace/FVDesktop.m:1086, src/apps-workspace/FVWindow.m:960, src/apps-workspace/FVWindow.m:3422 */
+/* FVDesktop.m:1086, FVWindow.m:960, FVWindow.m:3422 */
 "Eject" = "取り出す";
 
-/* src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVWindow.m:3406 */
+/* FVDesktop.m:1090, FVWindow.m:3406 */
 "Make Alias" = "エイリアスを作成";
 
-/* src/apps-workspace/FVDesktop.m:1090 */
+/* FVDesktop.m:1090 */
 "Show in File Viewer" = "ファイルビューアで表示";
 
-/* src/apps-workspace/FVDesktop.m:1261, src/apps-workspace/FVWindow.m:3107 */
+/* FVDesktop.m:1261, FVWindow.m:3107 */
 "New Folder %lu" = "新規フォルダ %lu";
 
-/* src/apps-workspace/FVDesktop.m:1385 */
+/* FVDesktop.m:1385 */
 "Can’t Rename" = "名前を変更できません";
 
-/* src/apps-workspace/FVDesktopSettings.m:126 */
+/* FVDesktopSettings.m:126 */
 "NeXT miniwindows" = "NeXT のミニウインドウ";
 
-/* src/apps-workspace/FVDesktopSettings.m:126 */
+/* FVDesktopSettings.m:126 */
 "WindowServer previews" = "WindowServer のプレビュー";
 
-/* src/apps-workspace/FVDesktopSettings.m:127 */
+/* FVDesktopSettings.m:127 */
 "Into the Dock" = "Dock の中へ";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Right" = "右";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Left" = "左";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Top" = "上";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Bottom" = "下";
 
-/* src/apps-workspace/FVDesktopSettings.m:131 */
+/* FVDesktopSettings.m:131 */
 "Mac (menu bar)" = "Mac (メニューバー)";
 
-/* src/apps-workspace/FVDesktopSettings.m:132 */
+/* FVDesktopSettings.m:132 */
 "Windows (in each window)" = "Windows (ウインドウごと)";
 
-/* src/apps-workspace/FVDesktopSettings.m:134 */
+/* FVDesktopSettings.m:134 */
 "Original NeXT" = "オリジナルの NeXT";
 
-/* src/apps-workspace/FVDesktopSettings.m:134, src/apps-workspace/FVDesktopSettings.m:136, src/apps-workspace/FVDesktopSettings.m:140, src/apps-workspace/FVDesktopSettings.m:574 */
+/* FVDesktopSettings.m:134, FVDesktopSettings.m:136, FVDesktopSettings.m:140, FVDesktopSettings.m:574 */
 "Mac" = "Mac";
 
-/* src/apps-workspace/FVDesktopSettings.m:134, src/apps-workspace/FVDesktopSettings.m:136, src/apps-workspace/FVDesktopSettings.m:140, src/apps-workspace/FVDesktopSettings.m:574 */
+/* FVDesktopSettings.m:134, FVDesktopSettings.m:136, FVDesktopSettings.m:140, FVDesktopSettings.m:574 */
 "Windows" = "Windows";
 
-/* src/apps-workspace/FVDesktopSettings.m:138 */
+/* FVDesktopSettings.m:138 */
 "Dark" = "ダーク";
 
-/* src/apps-workspace/FVDesktopSettings.m:138 */
+/* FVDesktopSettings.m:138 */
 "Light" = "ライト";
 
-/* src/apps-workspace/FVDesktopSettings.m:142 */
+/* FVDesktopSettings.m:142 */
 "Files and folders" = "ファイルとフォルダ";
 
-/* src/apps-workspace/FVDesktopSettings.m:142 */
+/* FVDesktopSettings.m:142 */
 "Files, folders and disks" = "ファイル、フォルダ、ディスク";
 
-/* src/apps-workspace/FVDesktopSettings.m:572 */
+/* FVDesktopSettings.m:572 */
 "Choose your style:" = "スタイルを選択:";
 
-/* src/apps-workspace/FVDesktopSettings.m:596 */
+/* FVDesktopSettings.m:596 */
 "Dock position:" = "Dock の位置:";
 
-/* src/apps-workspace/FVDesktopSettings.m:601 */
+/* FVDesktopSettings.m:601 */
 "Menu style:" = "メニューのスタイル:";
 
-/* src/apps-workspace/FVDesktopSettings.m:603 */
+/* FVDesktopSettings.m:603 */
 "Minimize windows:" = "ウインドウの最小化:";
 
-/* src/apps-workspace/FVDesktopSettings.m:611 */
+/* FVDesktopSettings.m:611 */
 "Dock style:" = "Dock のスタイル:";
 
-/* src/apps-workspace/FVDesktopSettings.m:616 */
+/* FVDesktopSettings.m:616 */
 "Scroller style:" = "スクローラのスタイル:";
 
-/* src/apps-workspace/FVDesktopSettings.m:618 */
+/* FVDesktopSettings.m:618 */
 "Window style:" = "ウインドウのスタイル:";
 
-/* src/apps-workspace/FVDesktopSettings.m:622 */
+/* FVDesktopSettings.m:620 */
+"Appearance:" = "外観:";
+
+/* FVDesktopSettings.m:622 */
 "Desktop icons:" = "デスクトップのアイコン:";
 
-/* src/apps-workspace/FVDesktopSettings.m:626 */
+/* FVDesktopSettings.m:626 */
 "The theme sets the defaults; changes apply at once." = "デフォルトはテーマで決まります。変更はすぐに適用されます。";
 
-/* src/apps-workspace/FVDesktopSettings.m:695 */
+/* FVDesktopSettings.m:695 */
 "Use style default (%@)" = "スタイルのデフォルト (%@)";
 
-/* src/apps-workspace/FVDesktopSettings.m:696 */
+/* FVDesktopSettings.m:696 */
 "Use theme default (%@)" = "テーマのデフォルト (%@)";
 
-/* src/apps-workspace/FVDesktopSettings.m:709 */
+/* FVDesktopSettings.m:709 */
 "The Dock can't be at the top with the Mac menu bar." = "Mac のメニューバーを使うときは、Dock を上に置けません。";
 
-/* src/apps-workspace/FVDesktopSettings.m:718 */
+/* FVDesktopSettings.m:718 */
 "%@ pixels" = "%@ ピクセル";
 
-/* src/apps-workspace/FVDockSettings.m:64 */
+/* FVDockSettings.m:64 */
 "Bluetooth" = "Bluetooth";
 
-/* src/apps-workspace/FVDockSettings.m:65 */
+/* FVDockSettings.m:65 */
 "Battery" = "バッテリー";
 
-/* src/apps-workspace/FVDockSettings.m:66 */
+/* FVDockSettings.m:66 */
 "Sound" = "サウンド";
 
-/* src/apps-workspace/FVDockSettings.m:67 */
+/* FVDockSettings.m:67 */
 "Input source" = "入力ソース";
 
-/* src/apps-workspace/FVDockSettings.m:68 */
+/* FVDockSettings.m:68 */
 "Clock" = "時計";
 
-/* src/apps-workspace/FVDockSettings.m:165 */
+/* FVDockSettings.m:161 */
+"Size:" = "サイズ:";
+
+/* FVDockSettings.m:165 */
 "Small" = "小";
 
-/* src/apps-workspace/FVDockSettings.m:168 */
+/* FVDockSettings.m:168 */
 "Large" = "大";
 
-/* src/apps-workspace/FVDockSettings.m:184 */
+/* FVDockSettings.m:174 */
+"Magnification:" = "拡大:";
+
+/* FVDockSettings.m:184 */
 "Restore Defaults" = "デフォルトに戻す";
 
-/* src/apps-workspace/FVDockSettings.m:195 */
+/* FVDockSettings.m:190 */
+"Dots:" = "ドット:";
+
+/* FVDockSettings.m:195 */
 "Under open applications" = "起動中のアプリケーションの下";
 
-/* src/apps-workspace/FVDockSettings.m:196 */
+/* FVDockSettings.m:196 */
 "Under applications not open" = "起動していないアプリケーションの下";
 
-/* src/apps-workspace/FVDockSettings.m:202 */
+/* FVDockSettings.m:202 */
 "Animate opening applications" = "アプリケーションの起動をアニメーション";
 
-/* src/apps-workspace/FVDockSettings.m:206 */
+/* FVDockSettings.m:206 */
 "Bounce when an application needs attention" = "アプリケーションが注意を求めたら弾ませる";
 
-/* src/apps-workspace/FVDockSettings.m:210 */
+/* FVDockSettings.m:210 */
 "Open applications with a single click" = "シングルクリックでアプリケーションを開く";
 
-/* src/apps-workspace/FVDockSettings.m:217 */
+/* FVDockSettings.m:217 */
 "Status extras" = "ステータス表示";
 
-/* src/apps-workspace/FVDockSettings.m:223 */
+/* FVDockSettings.m:223 */
 "Show in the Dock or menu bar:" = "Dock またはメニューバーに表示:";
 
-/* src/apps-workspace/FVEject.m:140 */
+/* FVEject.m:140 */
 "The disk “%@” wasn’t ejected because one or more programs may be using it." = "ディスク「%@」は、使用中のプログラムがあるため取り出せませんでした。";
 
-/* src/apps-workspace/FVEject.m:143 */
+/* FVEject.m:143 */
 "You don’t have permission to eject “%@”." = "「%@」を取り出すアクセス権がありません。";
 
-/* src/apps-workspace/FVEject.m:145 */
+/* FVEject.m:145 */
 "The disk “%@” wasn’t ejected%@" = "ディスク「%@」は取り出せませんでした%@";
 
-/* src/apps-workspace/FVEject.m:147 */
+/* FVEject.m:147 */
 "Disk Not Ejected" = "ディスクを取り出せません";
 
-/* src/apps-workspace/FVEject.m:225 */
+/* FVEject.m:225 */
 "the disk service isn’t available" = "ディスクサービスを利用できません";
 
-/* src/apps-workspace/FVEject.m:240 */
+/* FVEject.m:240 */
 "it isn’t a disk the system manages" = "システムが管理するディスクではありません";
 
-/* src/apps-workspace/FVInspector.m:148, src/apps-workspace/FVInspector.m:295, src/apps-workspace/FVInspector.m:595, src/apps-workspace/FVInspector.m:610 */
+/* FVInspector.m:148, FVInspector.m:295, FVInspector.m:595, FVInspector.m:610 */
 "Inspector" = "インスペクタ";
 
-/* src/apps-workspace/FVInspector.m:170 */
+/* FVInspector.m:170 */
 "Type a new name and press Return to rename." = "新しい名前を入力して Return キーを押すと、名前が変わります。";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:343, src/apps-workspace/FVInspector.m:440, src/apps-workspace/FVInspector.m:448, src/apps-workspace/FVInspector.m:450, src/apps-workspace/FVInspector.m:510, src/apps-workspace/FVInspector.m:514 */
+/* FVInspector.m:180, FVInspector.m:343, FVInspector.m:440, FVInspector.m:448, FVInspector.m:450, FVInspector.m:510, FVInspector.m:514 */
 "Size" = "サイズ";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:451, src/apps-workspace/FVInspector.m:515, src/apps-workspace/FVWindow.m:1594 */
+/* FVInspector.m:180, FVInspector.m:451, FVInspector.m:515, FVWindow.m:1594 */
 "Location" = "場所";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:454, src/apps-workspace/FVInspector.m:516 */
+/* FVInspector.m:180, FVInspector.m:454, FVInspector.m:516 */
 "Created" = "作成日";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:455, src/apps-workspace/FVInspector.m:517, src/apps-workspace/FVWindow.m:1565, src/apps-workspace/FVWindow.m:1927 */
+/* FVInspector.m:180, FVInspector.m:455, FVInspector.m:517, FVWindow.m:1565, FVWindow.m:1927 */
 "Modified" = "変更日";
 
-/* src/apps-workspace/FVInspector.m:181, src/apps-workspace/FVInspector.m:457, src/apps-workspace/FVInspector.m:518 */
+/* FVInspector.m:181, FVInspector.m:457, FVInspector.m:518 */
 "Link to" = "リンク先";
 
-/* src/apps-workspace/FVInspector.m:203 */
+/* FVInspector.m:203 */
 "Ownership and Permissions" = "所有権とアクセス権";
 
-/* src/apps-workspace/FVInspector.m:231 */
+/* FVInspector.m:208 */
+"Owner:" = "所有者:";
+
+/* FVInspector.m:219 */
+"Group:" = "グループ:";
+
+/* FVInspector.m:231 */
 "Read" = "読み";
 
-/* src/apps-workspace/FVInspector.m:231 */
+/* FVInspector.m:231 */
 "Write" = "書き";
 
-/* src/apps-workspace/FVInspector.m:231 */
+/* FVInspector.m:231 */
 "Execute" = "実行";
 
-/* src/apps-workspace/FVInspector.m:232 */
+/* FVInspector.m:232 */
 "Owner" = "所有者";
 
-/* src/apps-workspace/FVInspector.m:232 */
+/* FVInspector.m:232 */
 "Group" = "グループ";
 
-/* src/apps-workspace/FVInspector.m:232 */
+/* FVInspector.m:232 */
 "Others" = "他";
 
-/* src/apps-workspace/FVInspector.m:261 */
+/* FVInspector.m:261 */
 "%@ can %@" = "%1$@: %2$@";
 
-/* src/apps-workspace/FVInspector.m:280 */
+/* FVInspector.m:280 */
 "Apply" = "適用";
 
-/* src/apps-workspace/FVInspector.m:286 */
+/* FVInspector.m:286 */
 "Revert" = "元に戻す";
 
-/* src/apps-workspace/FVInspector.m:340 */
+/* FVInspector.m:340 */
 "%@ in %llu %@" = "%1$@ (%2$llu %3$@)";
 
-/* src/apps-workspace/FVInspector.m:341, src/apps-workspace/FVPanels.m:568 */
+/* FVInspector.m:341, FVPanels.m:568 */
 "item" = "項目";
 
-/* src/apps-workspace/FVInspector.m:341, src/apps-workspace/FVPanels.m:568 */
+/* FVInspector.m:341, FVPanels.m:568 */
 "items" = "項目";
 
-/* src/apps-workspace/FVInspector.m:342, src/apps-workspace/FVInspector.m:514 */
+/* FVInspector.m:342, FVInspector.m:514 */
 "%@ in all" = "合計 %@";
 
-/* src/apps-workspace/FVInspector.m:440, src/apps-workspace/FVInspector.m:510 */
+/* FVInspector.m:440, FVInspector.m:510 */
 "Calculating…" = "計算中...";
 
-/* src/apps-workspace/FVInspector.m:445 */
+/* FVInspector.m:445 */
 "%@ (%llu bytes)" = "%1$@ (%2$llu バイト)";
 
-/* src/apps-workspace/FVInspector.m:450, src/apps-workspace/FVModel.m:413, src/apps-workspace/FVModel.m:435, src/apps-workspace/FVPanels.m:486 */
+/* FVInspector.m:450, FVModel.m:413, FVModel.m:435, FVPanels.m:486 */
 "Unavailable" = "利用できません";
 
-/* src/apps-workspace/FVInspector.m:453 */
+/* FVInspector.m:453 */
 "Unknown" = "不明";
 
-/* src/apps-workspace/FVInspector.m:463 */
+/* FVInspector.m:463 */
 "This item is no longer there." = "この項目はもうありません。";
 
-/* src/apps-workspace/FVInspector.m:465 */
+/* FVInspector.m:465 */
 "A symbolic link has no permissions of its own; inspect the item it points to." = "シンボリックリンクにはアクセス権がありません。リンク先の項目を調べてください。";
 
-/* src/apps-workspace/FVInspector.m:469 */
+/* FVInspector.m:469 */
 "Only %@ or an administrator can change these." = "変更できるのは %@ か管理者だけです。";
 
-/* src/apps-workspace/FVInspector.m:472 */
+/* FVInspector.m:472 */
 "Changes apply when you click Apply." = "「適用」をクリックすると変更が適用されます。";
 
-/* src/apps-workspace/FVInspector.m:473 */
+/* FVInspector.m:473 */
 "Changes apply when you click Apply. Only an administrator can change the owner." = "「適用」をクリックすると変更が適用されます。所有者を変更できるのは管理者だけです。";
 
-/* src/apps-workspace/FVInspector.m:496, src/apps-workspace/FVPanels.m:169, src/apps-workspace/FVRewind.m:156 */
+/* FVInspector.m:496, FVPanels.m:169, FVRewind.m:156 */
 "%lu items" = "%lu 項目";
 
-/* src/apps-workspace/FVInspector.m:502 */
+/* FVInspector.m:502 */
 "%lu folder" = "%lu フォルダ";
 
-/* src/apps-workspace/FVInspector.m:502 */
+/* FVInspector.m:502 */
 "%lu folders" = "%lu フォルダ";
 
-/* src/apps-workspace/FVInspector.m:505 */
+/* FVInspector.m:505 */
 "%lu file" = "%lu ファイル";
 
-/* src/apps-workspace/FVInspector.m:505 */
+/* FVInspector.m:505 */
 "%lu files" = "%lu ファイル";
 
-/* src/apps-workspace/FVInspector.m:515 */
+/* FVInspector.m:515 */
 "Several folders" = "複数のフォルダ";
 
-/* src/apps-workspace/FVInspector.m:524 */
+/* FVInspector.m:524 */
 "Select one item to see or change its owner and permissions." = "所有者とアクセス権を表示・変更するには、項目を 1 つ選択してください。";
 
-/* src/apps-workspace/FVInspector.m:595 */
+/* FVInspector.m:595 */
 "The change couldn’t be made." = "変更できませんでした。";
 
-/* src/apps-workspace/FVInspector.m:610 */
+/* FVInspector.m:610 */
 "The item couldn’t be renamed." = "項目の名前を変更できませんでした。";
 
-/* src/apps-workspace/FVModel.m:164 */
+/* FVModel.m:164 */
 "Today at %@" = "今日 %@";
 
-/* src/apps-workspace/FVModel.m:166 */
+/* FVModel.m:166 */
 "Yesterday at %@" = "昨日 %@";
 
-/* src/apps-workspace/FVModel.m:167 */
+/* FVModel.m:167 */
 "%@ at %@" = "%1$@ %2$@";
 
-/* src/apps-workspace/FVModel.m:415, src/apps-workspace/FVModel.m:514 */
+/* FVModel.m:415, FVModel.m:514 */
 "Broken symbolic link" = "壊れたシンボリックリンク";
 
-/* src/apps-workspace/FVModel.m:415, src/apps-workspace/FVPanels.m:431 */
+/* FVModel.m:415, FVPanels.m:431 */
 "Symbolic link" = "シンボリックリンク";
 
-/* src/apps-workspace/FVModel.m:416, src/apps-workspace/FVWindow.m:3442 */
+/* FVModel.m:416, FVWindow.m:3442 */
 "Folder" = "フォルダ";
 
-/* src/apps-workspace/FVModel.m:418 */
+/* FVModel.m:418 */
 " file" = " ファイル";
 
-/* src/apps-workspace/FVOperations.m:166 */
+/* FVOperations.m:166 */
 " copy" = " のコピー";
 
-/* src/apps-workspace/FVOperations.m:167 */
+/* FVOperations.m:167 */
 " copy %lu" = " のコピー %lu";
 
-/* src/apps-workspace/FVOperations.m:193 */
+/* FVOperations.m:193 */
 " (restored)" = " (復元)";
 
-/* src/apps-workspace/FVOperations.m:194 */
+/* FVOperations.m:194 */
 " (restored %lu)" = " (復元 %lu)";
 
-/* src/apps-workspace/FVOperations.m:254 */
+/* FVOperations.m:254 */
 "Cancelled; source retained." = "中止しました。元の項目は残っています。";
 
-/* src/apps-workspace/FVOperations.m:267 */
+/* FVOperations.m:267 */
 "Cannot read complete symbolic link" = "シンボリックリンクを最後まで読めません";
 
-/* src/apps-workspace/FVOperations.m:274 */
+/* FVOperations.m:274 */
 "Cannot copy link: %s" = "リンクをコピーできません: %s";
 
-/* src/apps-workspace/FVOperations.m:281 */
+/* FVOperations.m:281 */
 "Cannot read %@: %s" = "%@ を読めません: %s";
 
-/* src/apps-workspace/FVOperations.m:286 */
+/* FVOperations.m:286 */
 "Source changed before opening" = "開く前に元の項目が変更されました";
 
-/* src/apps-workspace/FVOperations.m:293 */
+/* FVOperations.m:293 */
 "Cannot create %@: %s" = "%@ を作成できません: %s";
 
-/* src/apps-workspace/FVOperations.m:349 */
+/* FVOperations.m:349 */
 "Copy of %@ incomplete: %s. Source retained." = "%@ のコピーが完了しませんでした: %s。元の項目は残っています。";
 
-/* src/apps-workspace/FVOperations.m:358 */
+/* FVOperations.m:358 */
 "Recursive directory cycle detected; source retained" = "ディレクトリの循環が見つかりました。元の項目は残っています";
 
-/* src/apps-workspace/FVOperations.m:362 */
+/* FVOperations.m:362 */
 "Cannot read directory %@: %s" = "ディレクトリ %@ を読めません: %s";
 
-/* src/apps-workspace/FVOperations.m:368 */
+/* FVOperations.m:368 */
 "Directory changed before opening" = "開く前にディレクトリが変更されました";
 
-/* src/apps-workspace/FVOperations.m:374 */
+/* FVOperations.m:374 */
 "Cannot enumerate directory" = "ディレクトリの中身を調べられません";
 
-/* src/apps-workspace/FVOperations.m:379 */
+/* FVOperations.m:379 */
 "Cannot create destination directory" = "コピー先のディレクトリを作成できません";
 
-/* src/apps-workspace/FVOperations.m:385 */
+/* FVOperations.m:385 */
 "Cannot open destination directory" = "コピー先のディレクトリを開けません";
 
-/* src/apps-workspace/FVOperations.m:397 */
+/* FVOperations.m:397 */
 "Unrepresentable filename; source retained" = "使えない文字を含むファイル名です。元の項目は残っています";
 
-/* src/apps-workspace/FVOperations.m:410 */
+/* FVOperations.m:410 */
 "Directory enumeration failed" = "ディレクトリの中身を調べられませんでした";
 
-/* src/apps-workspace/FVOperations.m:412 */
+/* FVOperations.m:412 */
 "Directory changed while copying; source retained" = "コピー中にディレクトリが変更されました。元の項目は残っています";
 
-/* src/apps-workspace/FVOperations.m:416 */
+/* FVOperations.m:416 */
 "Cannot preserve directory metadata" = "ディレクトリの属性を保持できません";
 
-/* src/apps-workspace/FVOperations.m:422 */
+/* FVOperations.m:422 */
 "Sockets, devices and FIFOs are not copied" = "ソケット、デバイス、FIFO はコピーされません";
 
-/* src/apps-workspace/FVOperations.m:424 */
+/* FVOperations.m:424 */
 "Source changed during copy; source retained" = "コピー中に元の項目が変更されました。元の項目は残っています";
 
-/* src/apps-workspace/FVOperations.m:444 */
+/* FVOperations.m:444 */
 "Cannot open private staging directory" = "作業用ディレクトリを開けません";
 
-/* src/apps-workspace/FVOperations.m:676 */
+/* FVOperations.m:676 */
 "Cancelled" = "中止しました";
 
-/* src/apps-workspace/FVOperations.m:679 */
+/* FVOperations.m:679 */
 "Paths must be absolute and representable without embedded NUL characters" = "パスは絶対パスで、NUL 文字を含まない必要があります";
 
-/* src/apps-workspace/FVOperations.m:691 */
+/* FVOperations.m:691 */
 "Source and destination are the same file" = "元の項目と移動先が同じファイルです";
 
-/* src/apps-workspace/FVOperations.m:695 */
+/* FVOperations.m:695 */
 "A folder cannot be placed inside itself" = "フォルダをそれ自身の中に入れることはできません";
 
-/* src/apps-workspace/FVOperations.m:709 */
+/* FVOperations.m:709 */
 "Source identity changed during move; inspect retained destination %@" = "移動中に元の項目が別のものに変わりました。残っている移動先 %@ を確認してください";
 
-/* src/apps-workspace/FVOperations.m:711 */
+/* FVOperations.m:711 */
 "Source changed during move; restored without overwriting" = "移動中に元の項目が変更されました。上書きせずに元に戻しました";
 
-/* src/apps-workspace/FVOperations.m:719 */
+/* FVOperations.m:719 */
 "Can’t write in “%@”: %s." = "「%@」に書き込めません: %s。";
 
-/* src/apps-workspace/FVOperations.m:727 */
+/* FVOperations.m:727 */
 "Cancelled before publication; source retained" = "完了前に中止しました。元の項目は残っています";
 
-/* src/apps-workspace/FVOperations.m:738 */
+/* FVOperations.m:738 */
 "Cannot secure source for cross-filesystem move; source retained" = "ファイルシステムをまたぐ移動の準備ができません。元の項目は残っています";
 
-/* src/apps-workspace/FVOperations.m:741 */
+/* FVOperations.m:741 */
 "Source changed or move cancelled after copy; source retained" = "コピー後に元の項目が変更されたか、移動が中止されました。元の項目は残っています";
 
-/* src/apps-workspace/FVOperations.m:744 */
+/* FVOperations.m:744 */
 "Cannot publish copy: %s" = "コピーを完了できません: %s";
 
-/* src/apps-workspace/FVOperations.m:750 */
+/* FVOperations.m:750 */
 "The original of “%@” is kept at %@ because its old name is now taken. Move it back yourself." = "元の名前がすでに使われているため、「%1$@」の元の項目は %2$@ に残してあります。手動で戻してください。";
 
-/* src/apps-workspace/FVOperations.m:760 */
+/* FVOperations.m:760 */
 "Copy completed at %@, but source removal stopped (changed file, cancellation, or permissions). Remaining source data is at %@. Inspect both locations before cleanup." = "%1$@ へのコピーは完了しましたが、元の項目の削除が止まりました (ファイルの変更、中止、またはアクセス権のため)。元のデータは %2$@ に残っています。片付ける前に両方を確認してください。";
 
-/* src/apps-workspace/FVOperations.m:769 */
+/* FVOperations.m:769 */
 "A temporary folder was left at %@ (%@). You can remove it." = "一時フォルダが %1$@ (%2$@) に残っています。削除してかまいません。";
 
-/* src/apps-workspace/FVOperations.m:798 */
+/* FVOperations.m:798 */
 "The Trash can’t be made: %s." = "ごみ箱を作成できません: %s。";
 
-/* src/apps-workspace/FVOperations.m:802 */
+/* FVOperations.m:802 */
 "The Trash must be a folder of your own, and not a link." = "ごみ箱は自分のフォルダで、リンクでない必要があります。";
 
-/* src/apps-workspace/FVOperations.m:870 */
+/* FVOperations.m:870 */
 "Trash requires an absolute representable path" = "ごみ箱には、使える文字だけの絶対パスが必要です";
 
-/* src/apps-workspace/FVOperations.m:875 */
+/* FVOperations.m:875 */
 "Source or Trash filesystem is unavailable" = "元の項目またはごみ箱のファイルシステムを利用できません";
 
-/* src/apps-workspace/FVOperations.m:877 */
+/* FVOperations.m:877 */
 "Trash unavailable on this filesystem. No file was deleted; per-volume Trash is not implemented." = "このファイルシステムではごみ箱を使えません。ファイルは削除されていません (ボリュームごとのごみ箱には未対応です)。";
 
-/* src/apps-workspace/FVOperations.m:883 */
+/* FVOperations.m:883 */
 "Cannot trash Trash or one of its ancestors/items" = "ごみ箱自身や、その親フォルダ・中の項目はごみ箱に入れられません";
 
-/* src/apps-workspace/FVOperations.m:887 */
+/* FVOperations.m:887 */
 "Trash failed: %s. Source retained." = "ごみ箱に入れられませんでした: %s。元の項目は残っています。";
 
-/* src/apps-workspace/FVOperations.m:926 */
+/* FVOperations.m:926 */
 "“%@” is no longer there." = "「%@」はもうありません。";
 
-/* src/apps-workspace/FVOperations.m:931 */
+/* FVOperations.m:931 */
 "You can’t change the owner or group of “%@”." = "「%@」の所有者やグループは変更できません。";
 
-/* src/apps-workspace/FVOperations.m:932 */
+/* FVOperations.m:932 */
 "The owner of “%@” couldn’t be changed: %s." = "「%@」の所有者を変更できませんでした: %s。";
 
-/* src/apps-workspace/FVOperations.m:939 */
+/* FVOperations.m:939 */
 "A symbolic link’s permissions can’t be changed." = "シンボリックリンクのアクセス権は変更できません。";
 
-/* src/apps-workspace/FVOperations.m:942 */
+/* FVOperations.m:942 */
 "You can’t change the permissions of “%@”." = "「%@」のアクセス権は変更できません。";
 
-/* src/apps-workspace/FVOperations.m:943 */
+/* FVOperations.m:943 */
 "The permissions of “%@” couldn’t be changed: %s." = "「%@」のアクセス権を変更できませんでした: %s。";
 
-/* src/apps-workspace/FVOperations.m:955 */
+/* FVOperations.m:955 */
 "Undo target is unavailable" = "取り消す対象がありません";
 
-/* src/apps-workspace/FVOperations.m:958 */
+/* FVOperations.m:958 */
 "Undo refused: the item changed since the operation" = "取り消せません: 操作のあとで項目が変更されました";
 
-/* src/apps-workspace/FVOperations.m:965 */
+/* FVOperations.m:965 */
 "Undo failed without overwriting anything: %s" = "取り消せませんでした (何も上書きしていません): %s";
 
-/* src/apps-workspace/FVOperations.m:975 */
+/* FVOperations.m:975 */
 "Undo stopped; inspect retained item at %@" = "取り消しを中断しました。%@ に残っている項目を確認してください";
 
-/* src/apps-workspace/FVOperations.m:976 */
+/* FVOperations.m:976 */
 "Undo refused: item changed or folder is no longer empty" = "取り消せません: 項目が変更されたか、フォルダが空ではなくなりました";
 
-/* src/apps-workspace/FVOperations.m:1030 */
+/* FVOperations.m:1030 */
 "The name can’t be used on this file system." = "この名前はこのファイルシステムでは使えません。";
 
-/* src/apps-workspace/FVOperations.m:1074 */
+/* FVOperations.m:1074 */
 "The item or the one it would replace changed before it could be handled." = "処理する前に、項目または置き換え先の項目が変更されました。";
 
-/* src/apps-workspace/FVOperations.m:1080 */
+/* FVOperations.m:1080 */
 "Source and destination are the same file." = "元の項目と移動先が同じファイルです。";
 
-/* src/apps-workspace/FVOperations.m:1126 */
+/* FVOperations.m:1126 */
 "The item there now couldn’t be moved to the Trash, so nothing was replaced." = "置き換え先の項目をごみ箱に入れられなかったため、何も置き換えていません。";
 
-/* src/apps-workspace/FVOperations.m:1135 */
+/* FVOperations.m:1135 */
 "Workspace replaced item" = "Workspace で置き換えた項目";
 
-/* src/apps-workspace/FVOperations.m:1138 */
+/* FVOperations.m:1138 */
 "The existing item couldn’t be set aside, so nothing was replaced." = "既存の項目を退避できなかったため、何も置き換えていません。";
 
-/* src/apps-workspace/FVOperations.m:1143 */
+/* FVOperations.m:1143 */
 "The replaced “%@” is kept as “%@” in %@. Folders aren’t merged; remove it when you no longer need it." = "置き換えた「%1$@」は、%3$@ に「%2$@」として残してあります。フォルダは結合されません。不要になったら削除してください。";
 
-/* src/apps-workspace/FVPanels.m:90 */
+/* FVPanels.m:90 */
 "%llu byte" = "%llu バイト";
 
-/* src/apps-workspace/FVPanels.m:90 */
+/* FVPanels.m:90 */
 "%llu bytes" = "%llu バイト";
 
-/* src/apps-workspace/FVPanels.m:222 */
+/* FVPanels.m:222 */
 "Processes" = "プロセス";
 
-/* src/apps-workspace/FVPanels.m:262 */
+/* FVPanels.m:262 */
 "Copying %@ to %@" = "%1$@ を %2$@ にコピー中";
 
-/* src/apps-workspace/FVPanels.m:264 */
+/* FVPanels.m:264 */
 "Moving %@ to %@" = "%1$@ を %2$@ に移動中";
 
-/* src/apps-workspace/FVPanels.m:266 */
+/* FVPanels.m:266 */
 "Restoring %@ to %@" = "%1$@ を %2$@ に復元中";
 
-/* src/apps-workspace/FVPanels.m:268 */
+/* FVPanels.m:268 */
 "Duplicating %@" = "%@ を複製中";
 
-/* src/apps-workspace/FVPanels.m:270 */
+/* FVPanels.m:270 */
 "Moving %@ to the Trash" = "%@ をごみ箱に入れています";
 
-/* src/apps-workspace/FVPanels.m:272 */
+/* FVPanels.m:272 */
 "Deleting %@" = "%@ を削除中";
 
-/* src/apps-workspace/FVPanels.m:300, src/apps-workspace/FVPanels.m:335, src/apps-workspace/FVPanels.m:573 */
+/* FVPanels.m:300, FVPanels.m:335, FVPanels.m:573 */
 "Stop" = "停止";
 
-/* src/apps-workspace/FVPanels.m:308, src/apps-workspace/FVPanels.m:344 */
+/* FVPanels.m:308, FVPanels.m:344 */
 "Preparing…" = "準備中...";
 
-/* src/apps-workspace/FVPanels.m:361 */
+/* FVPanels.m:361 */
 "%@ of %@" = "%1$@ / %2$@";
 
-/* src/apps-workspace/FVPanels.m:363 */
+/* FVPanels.m:363 */
 "%@ of %@ items" = "%1$@ / %2$@ 項目";
 
-/* src/apps-workspace/FVPanels.m:365 */
+/* FVPanels.m:365 */
 "%lu of %lu" = "%1$lu / %2$lu";
 
-/* src/apps-workspace/FVPanels.m:378, src/apps-workspace/FVWindow.m:3738, src/apps-workspace/FVWindow.m:3762 */
+/* FVPanels.m:378, FVWindow.m:3738, FVWindow.m:3762 */
 "Stopping…" = "停止中...";
 
-/* src/apps-workspace/FVPanels.m:380 */
+/* FVPanels.m:380 */
 "Stopping. Items already finished stay where they are." = "停止しています。処理が済んだ項目はそのままです。";
 
-/* src/apps-workspace/FVPanels.m:407 */
+/* FVPanels.m:407 */
 "Unknown date" = "日付不明";
 
-/* src/apps-workspace/FVPanels.m:427 */
+/* FVPanels.m:427 */
 "Folder, %lu item" = "フォルダ、%lu 項目";
 
-/* src/apps-workspace/FVPanels.m:427 */
+/* FVPanels.m:427 */
 "Folder, %lu items" = "フォルダ、%lu 項目";
 
-/* src/apps-workspace/FVPanels.m:434 */
+/* FVPanels.m:434 */
 "%@ file" = "%@ ファイル";
 
-/* src/apps-workspace/FVPanels.m:465 */
+/* FVPanels.m:465 */
 " — newer" = " — 新しい";
 
-/* src/apps-workspace/FVPanels.m:490 */
+/* FVPanels.m:490 */
 "Modified %@" = "変更日 %@";
 
-/* src/apps-workspace/FVPanels.m:513, src/apps-workspace/FVWindow.m:3597, src/apps-workspace/FVWindow.m:3822 */
+/* FVPanels.m:513, FVWindow.m:3597, FVWindow.m:3822 */
 "Move" = "移動";
 
-/* src/apps-workspace/FVPanels.m:520 */
+/* FVPanels.m:520 */
 "An item named “%@” already exists in “%@”." = "「%2$@」には「%1$@」という名前の項目がすでにあります。";
 
-/* src/apps-workspace/FVPanels.m:530 */
+/* FVPanels.m:530 */
 "Do you want to replace it with the one you’re %@?" = "%@項目で置き換えますか?";
 
-/* src/apps-workspace/FVPanels.m:531 */
+/* FVPanels.m:531 */
 "moving" = "移動する";
 
-/* src/apps-workspace/FVPanels.m:531 */
+/* FVPanels.m:531 */
 "copying" = "コピーする";
 
-/* src/apps-workspace/FVPanels.m:542 */
+/* FVPanels.m:542 */
 "Existing item" = "既存の項目";
 
-/* src/apps-workspace/FVPanels.m:547 */
+/* FVPanels.m:547 */
 "Item you’re moving" = "移動する項目";
 
-/* src/apps-workspace/FVPanels.m:547 */
+/* FVPanels.m:547 */
 "Item you’re copying" = "コピーする項目";
 
-/* src/apps-workspace/FVPanels.m:555 */
+/* FVPanels.m:555 */
 "Replace keeps the old item beside the new one, named “Workspace replaced item…”. Folders are replaced, not merged." = "置き換えると、古い項目は「Workspace で置き換えた項目...」という名前で新しい項目の隣に残ります。フォルダは結合されず、置き換えられます。";
 
-/* src/apps-workspace/FVPanels.m:566 */
+/* FVPanels.m:566 */
 "Apply to all (%lu more %@)" = "すべてに適用 (残り %1$lu %2$@)";
 
-/* src/apps-workspace/FVPanels.m:573, src/apps-workspace/FVRewind.m:719 */
+/* FVPanels.m:573, FVRewind.m:719 */
 "Keep Both" = "両方とも残す";
 
-/* src/apps-workspace/FVPanels.m:573, src/apps-workspace/FVRewind.m:719 */
+/* FVPanels.m:573, FVRewind.m:719 */
 "Skip" = "スキップ";
 
-/* src/apps-workspace/FVPanels.m:573, src/apps-workspace/FVRewind.m:719 */
+/* FVPanels.m:573, FVRewind.m:719 */
 "Replace" = "置き換え";
 
-/* src/apps-workspace/FVPanels.m:688 */
+/* FVPanels.m:688 */
 "Recommended" = "推奨";
 
-/* src/apps-workspace/FVPanels.m:694 */
+/* FVPanels.m:694 */
 "Other Applications" = "その他のアプリケーション";
 
-/* src/apps-workspace/FVPanels.m:694 */
+/* FVPanels.m:694 */
 "All Applications" = "すべてのアプリケーション";
 
-/* src/apps-workspace/FVPanels.m:706 */
+/* FVPanels.m:706 */
 ".%@ files always open with %@." = ".%1$@ ファイルはいつも %2$@ で開きます。";
 
-/* src/apps-workspace/FVPanels.m:708 */
+/* FVPanels.m:708 */
 "No application is saved for .%@ files." = ".%@ ファイルを開くアプリケーションは設定されていません。";
 
-/* src/apps-workspace/FVPanels.m:710 */
+/* FVPanels.m:710 */
 "A file without an extension can’t have a saved application." = "拡張子のないファイルには、開くアプリケーションを設定できません。";
 
-/* src/apps-workspace/FVPanels.m:733 */
+/* FVPanels.m:733 */
 "Open With" = "このアプリケーションで開く";
 
-/* src/apps-workspace/FVPanels.m:740 */
+/* FVPanels.m:740 */
 "Choose an application to open “%@”." = "「%@」を開くアプリケーションを選択してください。";
 
-/* src/apps-workspace/FVPanels.m:774 */
+/* FVPanels.m:774 */
 "Other…" = "その他...";
 
-/* src/apps-workspace/FVPanels.m:777 */
+/* FVPanels.m:777 */
 "Choose an application bundle that isn’t listed" = "一覧にないアプリケーションバンドルを選択";
 
-/* src/apps-workspace/FVPanels.m:785 */
+/* FVPanels.m:785 */
 "Always open .%@ files with this application" = ".%@ ファイルをいつもこのアプリケーションで開く";
 
-/* src/apps-workspace/FVPanels.m:786 */
+/* FVPanels.m:786 */
 "Always open with this application" = "いつもこのアプリケーションで開く";
 
-/* src/apps-workspace/FVPanels.m:799 */
+/* FVPanels.m:799 */
 "Reset" = "リセット";
 
-/* src/apps-workspace/FVPanels.m:802 */
+/* FVPanels.m:802 */
 "Forget the saved application; Workspace will ask again" = "設定したアプリケーションを忘れます。Workspace がもう一度たずねます";
 
-/* src/apps-workspace/FVPanels.m:807, src/apps-workspace/FVRewind.m:565, src/apps-workspace/FVRewind.m:595, src/apps-workspace/FVRewind.m:1065, src/apps-workspace/FVWindow.m:725, src/apps-workspace/FVWindow.m:3654, src/apps-workspace/FVWindow.m:3684 */
+/* FVPanels.m:807, FVRewind.m:565, FVRewind.m:595, FVRewind.m:1065, FVWindow.m:725, FVWindow.m:3654, FVWindow.m:3684 */
 "Cancel" = "キャンセル";
 
-/* src/apps-workspace/FVPanels.m:892 */
+/* FVPanels.m:892 */
 "Choose an Application" = "アプリケーションを選択";
 
-/* src/apps-workspace/FVPanels.m:907 */
+/* FVPanels.m:907 */
 "Chosen" = "選択済み";
 
-/* src/apps-workspace/FVRewind.m:39 */
+/* FVRewind.m:39 */
 "Every 15 minutes" = "15 分ごと";
 
-/* src/apps-workspace/FVRewind.m:39 */
+/* FVRewind.m:39 */
 "Every hour" = "1 時間ごと";
 
-/* src/apps-workspace/FVRewind.m:39 */
+/* FVRewind.m:39 */
 "Every day" = "毎日";
 
-/* src/apps-workspace/FVRewind.m:40 */
+/* FVRewind.m:40 */
 "Every week" = "毎週";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "1 week" = "1 週間";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "2 weeks" = "2 週間";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "1 month" = "1 か月";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "3 months" = "3 か月";
 
-/* src/apps-workspace/FVRewind.m:96 */
+/* FVRewind.m:96 */
 "Today " = "今日 ";
 
-/* src/apps-workspace/FVRewind.m:98 */
+/* FVRewind.m:98 */
 "Yesterday " = "昨日 ";
 
-/* src/apps-workspace/FVRewind.m:138 */
+/* FVRewind.m:138 */
 "today at " = "今日 ";
 
-/* src/apps-workspace/FVRewind.m:140 */
+/* FVRewind.m:140 */
 "yesterday at " = "昨日 ";
 
-/* src/apps-workspace/FVRewind.m:141 */
+/* FVRewind.m:141 */
 "on " = "";
 
-/* src/apps-workspace/FVRewind.m:141, src/apps-workspace/FVRewind.m:706, src/apps-workspace/FVRewind.m:1674 */
+/* FVRewind.m:141, FVRewind.m:706, FVRewind.m:1674 */
 " at " = " ";
 
-/* src/apps-workspace/FVRewind.m:156 */
+/* FVRewind.m:156 */
 "%lu item" = "%lu 項目";
 
-/* src/apps-workspace/FVRewind.m:242 */
+/* FVRewind.m:242 */
 "Removed since" = "その後削除";
 
-/* src/apps-workspace/FVRewind.m:242 */
+/* FVRewind.m:242 */
 "Changed since" = "その後変更";
 
-/* src/apps-workspace/FVRewind.m:305 */
+/* FVRewind.m:305 */
 "Show only changes" = "変更のみ表示";
 
-/* src/apps-workspace/FVRewind.m:476 */
+/* FVRewind.m:476 */
 "OLDER ↑" = "以前 ↑";
 
-/* src/apps-workspace/FVRewind.m:476 */
+/* FVRewind.m:476 */
 "NOW ↓" = "現在 ↓";
 
-/* src/apps-workspace/FVRewind.m:502 */
+/* FVRewind.m:502 */
 "Now" = "現在";
 
-/* src/apps-workspace/FVRewind.m:553 */
+/* FVRewind.m:553 */
 "back to now" = "現在に戻る";
 
-/* src/apps-workspace/FVRewind.m:561 */
+/* FVRewind.m:561 */
 "Restore %@" = "%@ を復元";
 
-/* src/apps-workspace/FVRewind.m:562 */
+/* FVRewind.m:562 */
 "1 Item" = "1 項目";
 
-/* src/apps-workspace/FVRewind.m:562 */
+/* FVRewind.m:562 */
 "%lu Items" = "%lu 項目";
 
-/* src/apps-workspace/FVRewind.m:678, src/apps-workspace/FVWindow.m:3822 */
+/* FVRewind.m:678, FVWindow.m:3822 */
 "Restore" = "復元";
 
-/* src/apps-workspace/FVRewind.m:692 */
+/* FVRewind.m:692 */
 "“%@” is in %@ now, too" = "「%1$@」は現在の %2$@ にもあります";
 
-/* src/apps-workspace/FVRewind.m:703 */
+/* FVRewind.m:703 */
 "The one in %@ was changed %@. The one you are restoring is from %@." = "%1$@ にある項目は%2$@に変更されています。復元する項目は %3$@ のものです。";
 
-/* src/apps-workspace/FVRewind.m:705 */
+/* FVRewind.m:705 */
 "since" = "その後";
 
-/* src/apps-workspace/FVRewind.m:716 */
+/* FVRewind.m:716 */
 "Do this for every item" = "すべての項目に適用";
 
-/* src/apps-workspace/FVRewind.m:898 */
+/* FVRewind.m:898 */
 "the server" = "サーバ";
 
-/* src/apps-workspace/FVRewind.m:898, src/apps-workspace/FVRewind.m:920 */
+/* FVRewind.m:898, FVRewind.m:920 */
 "this computer" = "このコンピュータ";
 
-/* src/apps-workspace/FVRewind.m:916 */
+/* FVRewind.m:916 */
 "Your home folder is a plain folder, not a dataset of its own, so it can't have snapshots. Homes made before NextBSD gave each person a dataset need converting on %@ first." = "ホームフォルダが独立したデータセットではない普通のフォルダなので、スナップショットを作れません。ユーザごとにデータセットを用意するようになる前に作られたホームは、先に %@ で変換する必要があります。";
 
-/* src/apps-workspace/FVRewind.m:920 */
+/* FVRewind.m:920 */
 "the directory server" = "ディレクトリサーバ";
 
-/* src/apps-workspace/FVRewind.m:992, src/apps-workspace/FVRewind.m:1122, src/apps-workspace/FVRewind.m:1165, src/apps-workspace/FVRewind.m:1193, src/apps-workspace/FVWindow.m:1505 */
+/* FVRewind.m:992, FVRewind.m:1122, FVRewind.m:1165, FVRewind.m:1193, FVWindow.m:1505 */
 "Snapshots" = "スナップショット";
 
-/* src/apps-workspace/FVRewind.m:995 */
+/* FVRewind.m:995 */
 "Snapshots of %@'s home" = "%@ のホームのスナップショット";
 
-/* src/apps-workspace/FVRewind.m:1002 */
+/* FVRewind.m:1000 */
+"Snapshots:" = "スナップショット:";
+
+/* FVRewind.m:1002 */
 "On" = "オン";
 
-/* src/apps-workspace/FVRewind.m:1013 */
+/* FVRewind.m:1013 */
 "How often:" = "間隔:";
 
-/* src/apps-workspace/FVRewind.m:1027 */
+/* FVRewind.m:1027 */
 "Keep for:" = "保存期間:";
 
-/* src/apps-workspace/FVRewind.m:1032 */
+/* FVRewind.m:1032 */
 "Older snapshots are removed automatically." = "古いスナップショットは自動的に削除されます。";
 
-/* src/apps-workspace/FVRewind.m:1038 */
+/* FVRewind.m:1038 */
 "After 2 days, keep one a day" = "2 日を過ぎたら 1 日 1 つだけ残す";
 
-/* src/apps-workspace/FVRewind.m:1041 */
+/* FVRewind.m:1041 */
 "Take one before each system update" = "システムのアップデート前に作成";
 
-/* src/apps-workspace/FVRewind.m:1044 */
+/* FVRewind.m:1044 */
 "When space runs low, remove the oldest" = "空き容量が少なくなったら古いものから削除";
 
-/* src/apps-workspace/FVRewind.m:1047 */
+/* FVRewind.m:1047 */
 "Snapshots are kept on %@, in your home folder's dataset." = "スナップショットは %@ の、ホームフォルダのデータセットに保存されます。";
 
-/* src/apps-workspace/FVRewind.m:1057 */
+/* FVRewind.m:1057 */
 "Take Snapshot Now" = "今すぐスナップショットを作成";
 
-/* src/apps-workspace/FVRewind.m:1072 */
+/* FVRewind.m:1072 */
 "Save Schedule" = "スケジュールを保存";
 
-/* src/apps-workspace/FVRewind.m:1090, src/apps-workspace/FVRewind.m:1199, src/apps-workspace/FVRewind.m:1220 */
+/* FVRewind.m:1090, FVRewind.m:1199, FVRewind.m:1220 */
 "Status" = "状態";
 
-/* src/apps-workspace/FVRewind.m:1094 */
+/* FVRewind.m:1094 */
 "Off" = "オフ";
 
-/* src/apps-workspace/FVRewind.m:1100 */
+/* FVRewind.m:1100 */
 "%d kept · %.1f MB%@" = "%1$d 個保存 · %2$.1f MB%3$@";
 
-/* src/apps-workspace/FVRewind.m:1101 */
+/* FVRewind.m:1101 */
 " · latest " = " · 最新 ";
 
-/* src/apps-workspace/FVRewind.m:1126 */
+/* FVRewind.m:1126 */
 "Schedule" = "スケジュール";
 
-/* src/apps-workspace/FVRewind.m:1165 */
+/* FVRewind.m:1165 */
 "The schedule couldn't be saved in %@." = "スケジュールを %@ に保存できませんでした。";
 
-/* src/apps-workspace/FVRewind.m:1170 */
+/* FVRewind.m:1170 */
 "Snapshot schedule saved." = "スナップショットのスケジュールを保存しました。";
 
-/* src/apps-workspace/FVRewind.m:1171 */
+/* FVRewind.m:1171 */
 "Scheduled snapshots are off." = "スナップショットのスケジュールはオフです。";
 
-/* src/apps-workspace/FVRewind.m:1193 */
+/* FVRewind.m:1193 */
 "A snapshot couldn't be asked for in %@." = "%@ でスナップショットを要求できませんでした。";
 
-/* src/apps-workspace/FVRewind.m:1204 */
+/* FVRewind.m:1204 */
 "Taking a snapshot of your home folder… it appears in Rewind in under a minute." = "ホームフォルダのスナップショットを作成中です... 1 分以内に Rewind に表示されます。";
 
-/* src/apps-workspace/FVRewind.m:1245 */
+/* FVRewind.m:1245 */
 "No snapshot yet: %@ hasn't taken it. It appears in Rewind once it's taken." = "スナップショットはまだありません: %@ がまだ作成していません。作成されると Rewind に表示されます。";
 
-/* src/apps-workspace/FVRewind.m:1261 */
+/* FVRewind.m:1261 */
 "Snapshot taken: %@. %lu %@, %@." = "スナップショットを作成しました: %1$@。%2$lu %3$@、%4$@。";
 
-/* src/apps-workspace/FVRewind.m:1264 */
+/* FVRewind.m:1264 */
 "snapshot" = "個";
 
-/* src/apps-workspace/FVRewind.m:1264 */
+/* FVRewind.m:1264 */
 "snapshots" = "個";
 
-/* src/apps-workspace/FVRewind.m:1453 */
+/* FVRewind.m:1453 */
 "Rewind shows earlier versions of folders in your home folder." = "Rewind では、ホームフォルダ内のフォルダの以前の状態を表示します。";
 
-/* src/apps-workspace/FVRewind.m:1461 */
+/* FVRewind.m:1461 */
 "There are no snapshots of your home folder yet. Use Snapshots to turn them on, or to take one now." = "ホームフォルダのスナップショットはまだありません。「スナップショット」でオンにするか、今すぐ作成してください。";
 
-/* src/apps-workspace/FVRewind.m:1519, src/apps-workspace/FVWindow.m:1924 */
+/* FVRewind.m:1519, FVWindow.m:1924 */
 "File Viewer" = "ファイルビューア";
 
-/* src/apps-workspace/FVRewind.m:1672 */
+/* FVRewind.m:1672 */
 "%@ as they were on %@ · %lu removed since, %lu changed since" = "%2$@ 時点の %1$@ · その後削除 %3$lu、その後変更 %4$lu";
 
-/* src/apps-workspace/FVRewind.m:1740 */
+/* FVRewind.m:1740 */
 "Restored %@." = "%@ を復元しました。";
 
-/* src/apps-workspace/FVWindow.m:699 */
+/* FVWindow.m:699 */
 "Go to Folder" = "フォルダへ移動";
 
-/* src/apps-workspace/FVWindow.m:702 */
+/* FVWindow.m:702 */
 "Go to the folder:" = "移動するフォルダ:";
 
-/* src/apps-workspace/FVWindow.m:797, src/apps-workspace/FVWindow.m:859 */
+/* FVWindow.m:797, FVWindow.m:859 */
 "The folder “%@” can’t be found." = "フォルダ「%@」が見つかりません。";
 
-/* src/apps-workspace/FVWindow.m:801 */
+/* FVWindow.m:801 */
 "No folder in “%@” starts with “%@”." = "「%1$@」には「%2$@」で始まるフォルダがありません。";
 
-/* src/apps-workspace/FVWindow.m:820 */
+/* FVWindow.m:820 */
 "%@ and %lu more" = "%1$@ ほか %2$lu 項目";
 
-/* src/apps-workspace/FVWindow.m:867 */
+/* FVWindow.m:867 */
 "“%@” is a file, not a folder." = "「%@」はフォルダではなくファイルです。";
 
-/* src/apps-workspace/FVWindow.m:959 */
+/* FVWindow.m:959 */
 "Volume" = "ボリューム";
 
-/* src/apps-workspace/FVWindow.m:960 */
+/* FVWindow.m:960 */
 "Open in New Window" = "新規ウインドウで開く";
 
-/* src/apps-workspace/FVWindow.m:979, src/apps-workspace/FVWindow.m:1854, src/apps-workspace/FVWindow.m:2591 */
+/* FVWindow.m:979, FVWindow.m:1854, FVWindow.m:2591 */
 "Favorites" = "お気に入り";
 
-/* src/apps-workspace/FVWindow.m:980, src/apps-workspace/FVWindow.m:2594 */
+/* FVWindow.m:980, FVWindow.m:2594 */
 "Remove from Favorites" = "お気に入りから削除";
 
-/* src/apps-workspace/FVWindow.m:1497 */
+/* FVWindow.m:1497 */
 "Up" = "上へ";
 
-/* src/apps-workspace/FVWindow.m:1516 */
+/* FVWindow.m:1516 */
 "Type part of a name. Escape clears the search." = "名前の一部を入力します。Esc キーで検索を消去します。";
 
-/* src/apps-workspace/FVWindow.m:1521 */
+/* FVWindow.m:1521 */
 "This Folder" = "このフォルダ";
 
-/* src/apps-workspace/FVWindow.m:1522 */
+/* FVWindow.m:1522 */
 "Subfolders" = "サブフォルダ";
 
-/* src/apps-workspace/FVWindow.m:1523 */
+/* FVWindow.m:1523 */
 "Search only this folder, or this folder and all its subfolders" = "このフォルダだけか、すべてのサブフォルダも検索するか";
 
-/* src/apps-workspace/FVWindow.m:1565 */
+/* FVWindow.m:1565 */
 "Size (bytes)" = "サイズ (バイト)";
 
-/* src/apps-workspace/FVWindow.m:1618 */
+/* FVWindow.m:1618 */
 "Locations" = "場所";
 
-/* src/apps-workspace/FVWindow.m:1637, src/apps-workspace/FVWindow.m:2143, src/apps-workspace/FVWindow.m:2904 */
+/* FVWindow.m:1637, FVWindow.m:2143, FVWindow.m:2904 */
 "Loading…" = "読み込み中...";
 
-/* src/apps-workspace/FVWindow.m:1827 */
+/* FVWindow.m:1827 */
 "Network User" = "ネットワークユーザ";
 
-/* src/apps-workspace/FVWindow.m:1827 */
+/* FVWindow.m:1827 */
 "Local User" = "ローカルユーザ";
 
-/* src/apps-workspace/FVWindow.m:1829, src/apps-workspace/FVWindow.m:1830 */
+/* FVWindow.m:1829, FVWindow.m:1830 */
 "Volumes" = "ボリューム";
 
-/* src/apps-workspace/FVWindow.m:1855 */
+/* FVWindow.m:1855 */
 "Domains" = "ドメイン";
 
-/* src/apps-workspace/FVWindow.m:1927 */
+/* FVWindow.m:1927 */
 "Last Accessed" = "最終アクセス";
 
-/* src/apps-workspace/FVWindow.m:1930, src/apps-workspace/FVWindow.m:2258 */
+/* FVWindow.m:1930, FVWindow.m:2258 */
 "Recents" = "最近使った項目";
 
-/* src/apps-workspace/FVWindow.m:2142 */
+/* FVWindow.m:2142 */
 "Searching filenames beneath " = "ファイル名を検索中: ";
 
-/* src/apps-workspace/FVWindow.m:2193 */
+/* FVWindow.m:2193 */
 "%lu items%@%@" = "%1$lu 項目%2$@%3$@";
 
-/* src/apps-workspace/FVWindow.m:2194 */
+/* FVWindow.m:2194 */
 " • loading" = " • 読み込み中";
 
-/* src/apps-workspace/FVWindow.m:2262 */
+/* FVWindow.m:2262 */
 "Trash" = "ごみ箱";
 
-/* src/apps-workspace/FVWindow.m:2513 */
+/* FVWindow.m:2513 */
 "Can’t Open" = "開けません";
 
-/* src/apps-workspace/FVWindow.m:2514 */
+/* FVWindow.m:2514 */
 "“%@” can’t be opened because it no longer exists." = "「%@」はもうないため開けません。";
 
-/* src/apps-workspace/FVWindow.m:2560 */
+/* FVWindow.m:2560 */
 "Opening %@…" = "%@ を開いています...";
 
-/* src/apps-workspace/FVWindow.m:2578 */
+/* FVWindow.m:2578 */
 "Cannot open %@ with %@." = "%1$@ を %2$@ で開けません。";
 
-/* src/apps-workspace/FVWindow.m:2592 */
+/* FVWindow.m:2592 */
 "“%@” can’t be found." = "「%@」が見つかりません。";
 
-/* src/apps-workspace/FVWindow.m:2593 */
+/* FVWindow.m:2593 */
 "The folder was moved or deleted, or is on a disk that isn’t connected." = "フォルダが移動または削除されたか、接続されていないディスクにあります。";
 
-/* src/apps-workspace/FVWindow.m:2869 */
+/* FVWindow.m:2869 */
 "%lu items • %lu selected%@%@" = "%1$lu 項目 • %2$lu 選択%3$@%4$@";
 
-/* src/apps-workspace/FVWindow.m:2873 */
+/* FVWindow.m:2873 */
 " • Search root: " = " • 検索場所: ";
 
-/* src/apps-workspace/FVWindow.m:2898 */
+/* FVWindow.m:2898 */
 "Waiting for input…" = "入力待ち...";
 
-/* src/apps-workspace/FVWindow.m:2900 */
+/* FVWindow.m:2900 */
 "Launching application…" = "アプリケーションを起動中...";
 
-/* src/apps-workspace/FVWindow.m:2902 */
+/* FVWindow.m:2902 */
 "Working…" = "処理中...";
 
-/* src/apps-workspace/FVWindow.m:2904 */
+/* FVWindow.m:2904 */
 "Searching…" = "検索中...";
 
-/* src/apps-workspace/FVWindow.m:2906 */
+/* FVWindow.m:2906 */
 "Generating thumbnails…" = "サムネールを作成中...";
 
-/* src/apps-workspace/FVWindow.m:3212 */
+/* FVWindow.m:3212 */
 "A name can’t be empty, contain “/”, or be “.” or “..”." = "名前は空にできず、「/」を含めることも、「.」や「..」にすることもできません。";
 
-/* src/apps-workspace/FVWindow.m:3216 */
+/* FVWindow.m:3216 */
 "The name “%@” is already taken. Choose a different name." = "「%@」という名前はすでに使われています。別の名前を選んでください。";
 
-/* src/apps-workspace/FVWindow.m:3219 */
+/* FVWindow.m:3219 */
 "Wait for the current operation to finish, then press Return again." = "現在の操作が終わってから、もう一度 Return キーを押してください。";
 
-/* src/apps-workspace/FVWindow.m:3471 */
+/* FVWindow.m:3471 */
 " alias" = " のエイリアス";
 
-/* src/apps-workspace/FVWindow.m:3480 */
+/* FVWindow.m:3480 */
 "Can’t Make Alias" = "エイリアスを作成できません";
 
-/* src/apps-workspace/FVWindow.m:3481 */
+/* FVWindow.m:3481 */
 "An alias of “%@” can’t be made here: %s." = "ここには「%@」のエイリアスを作成できません: %s。";
 
-/* src/apps-workspace/FVWindow.m:3549 */
+/* FVWindow.m:3549 */
 "Cut: files remain in place until a successful Paste move" = "カット: ペーストで移動が終わるまで、ファイルは元の場所に残ります";
 
-/* src/apps-workspace/FVWindow.m:3592 */
+/* FVWindow.m:3592 */
 "Move To" = "移動先";
 
-/* src/apps-workspace/FVWindow.m:3637, src/apps-workspace/FVWindow.m:3684 */
+/* FVWindow.m:3594 */
+"Folder:" = "フォルダ:";
+
+/* FVWindow.m:3637, FVWindow.m:3684 */
 "This can’t be undone." = "この操作は取り消せません。";
 
-/* src/apps-workspace/FVWindow.m:3639 */
+/* FVWindow.m:3639 */
 "Delete “%@” permanently?" = "「%@」を完全に削除しますか?";
 
-/* src/apps-workspace/FVWindow.m:3643 */
+/* FVWindow.m:3643 */
 "Delete %lu items permanently?" = "%lu 項目を完全に削除しますか?";
 
-/* src/apps-workspace/FVWindow.m:3649, src/apps-workspace/FVWindow.m:3851 */
+/* FVWindow.m:3649, FVWindow.m:3851 */
 "and %lu more" = "ほか %lu 項目";
 
-/* src/apps-workspace/FVWindow.m:3654, src/apps-workspace/FVWindow.m:3823 */
+/* FVWindow.m:3654, FVWindow.m:3823 */
 "Delete Permanently" = "完全に削除";
 
-/* src/apps-workspace/FVWindow.m:3654 */
+/* FVWindow.m:3654 */
 "Delete" = "削除";
 
-/* src/apps-workspace/FVWindow.m:3679 */
+/* FVWindow.m:3679 */
 "Delete “%@” in the Trash permanently?" = "ごみ箱の「%@」を完全に削除しますか?";
 
-/* src/apps-workspace/FVWindow.m:3681 */
+/* FVWindow.m:3681 */
 "Delete the %lu items in the Trash permanently?" = "ごみ箱の %lu 項目を完全に削除しますか?";
 
-/* src/apps-workspace/FVWindow.m:3684, src/apps-workspace/FVWindow.m:3684 */
+/* FVWindow.m:3684, FVWindow.m:3684 */
 "Empty Trash" = "ごみ箱を空にする";
 
-/* src/apps-workspace/FVWindow.m:3704 */
+/* FVWindow.m:3704 */
 "Can’t Paste" = "ペーストできません";
 
-/* src/apps-workspace/FVWindow.m:3704 */
+/* FVWindow.m:3704 */
 "The copied items can’t be pasted here." = "コピーした項目はここにペーストできません。";
 
-/* src/apps-workspace/FVWindow.m:3714 */
+/* FVWindow.m:3714 */
 "Copying…" = "コピー中...";
 
-/* src/apps-workspace/FVWindow.m:3714 */
+/* FVWindow.m:3714 */
 "Moving…" = "移動中...";
 
-/* src/apps-workspace/FVWindow.m:3714 */
+/* FVWindow.m:3714 */
 "Deleting…" = "削除中...";
 
-/* src/apps-workspace/FVWindow.m:3715 */
+/* FVWindow.m:3715 */
 "Restoring…" = "復元中...";
 
-/* src/apps-workspace/FVWindow.m:3716 */
+/* FVWindow.m:3716 */
 "Duplicating…" = "複製中...";
 
-/* src/apps-workspace/FVWindow.m:3717 */
+/* FVWindow.m:3717 */
 "Moving to Trash…" = "ごみ箱に入れています...";
 
-/* src/apps-workspace/FVWindow.m:3717 */
+/* FVWindow.m:3717 */
 "Renaming…" = "名前を変更中...";
 
-/* src/apps-workspace/FVWindow.m:3718 */
+/* FVWindow.m:3718 */
 "Creating folder…" = "フォルダを作成中...";
 
-/* src/apps-workspace/FVWindow.m:3745 */
+/* FVWindow.m:3745 */
 "Counting “%@”…" = "「%@」を数えています...";
 
-/* src/apps-workspace/FVWindow.m:3748 */
+/* FVWindow.m:3748 */
 "%@ “%@” (%lu of %lu)…" = "%1$@ 「%2$@」(%3$lu / %4$lu)";
 
-/* src/apps-workspace/FVWindow.m:3764 */
+/* FVWindow.m:3764 */
 "Stopping; items already finished stay where they are." = "停止しています。処理が済んだ項目はそのままです。";
 
-/* src/apps-workspace/FVWindow.m:3817 */
+/* FVWindow.m:3817 */
 "copied" = "コピーでき";
 
-/* src/apps-workspace/FVWindow.m:3817 */
+/* FVWindow.m:3817 */
 "moved" = "移動でき";
 
-/* src/apps-workspace/FVWindow.m:3817 */
+/* FVWindow.m:3817 */
 "duplicated" = "複製でき";
 
-/* src/apps-workspace/FVWindow.m:3818 */
+/* FVWindow.m:3818 */
 "restored" = "復元でき";
 
-/* src/apps-workspace/FVWindow.m:3819 */
+/* FVWindow.m:3819 */
 "moved to the Trash" = "ごみ箱に入れられ";
 
-/* src/apps-workspace/FVWindow.m:3819 */
+/* FVWindow.m:3819 */
 "deleted" = "削除でき";
 
-/* src/apps-workspace/FVWindow.m:3819 */
+/* FVWindow.m:3819 */
 "renamed" = "名前を変更でき";
 
-/* src/apps-workspace/FVWindow.m:3820 */
+/* FVWindow.m:3820 */
 "created" = "作成でき";
 
-/* src/apps-workspace/FVWindow.m:3820 */
+/* FVWindow.m:3820 */
 "put back" = "元に戻せ";
 
-/* src/apps-workspace/FVWindow.m:3824 */
+/* FVWindow.m:3824 */
 "Undo" = "取り消す";
 
-/* src/apps-workspace/FVWindow.m:3825 */
+/* FVWindow.m:3825 */
 "handled" = "処理でき";
 
-/* src/apps-workspace/FVWindow.m:3832 */
+/* FVWindow.m:3832 */
 "“%@” couldn’t be %@." = "「%1$@」を%2$@ませんでした。";
 
-/* src/apps-workspace/FVWindow.m:3839 */
+/* FVWindow.m:3839 */
 "%lu items couldn’t be %@." = "%1$lu 項目を%2$@ませんでした。";
 
-/* src/apps-workspace/FVWindow.m:3855 */
+/* FVWindow.m:3855 */
 "Finished, with something to check." = "完了しました。確認が必要な項目があります。";
 
-/* src/apps-workspace/FVWindow.m:3897 */
+/* FVWindow.m:3897 */
 "Undoing…" = "取り消し中...";
 
-/* src/apps-workspace/FVWindow.m:3916 */
+/* FVWindow.m:3916 */
 "Stopped loading." = "読み込みを中止しました。";
 
-/* src/apps-workspace/FVWindow.m:4352 */
+/* FVWindow.m:4352 */
 " • %.1f GiB available" = " • 空き %.1f GiB";
 
