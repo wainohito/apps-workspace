@@ -292,7 +292,7 @@ FVInspectorRect (CGFloat x, CGFloat top, CGFloat width, CGFloat height)
                                            selector:@selector (panelWillClose:)
                                                name:NSWindowWillCloseNotification
                                              object:panel];
-  if (![panel setFrameUsingName:NSLocalizedString(@"Inspector", nil)])
+  if (![panel setFrameUsingName:@"Inspector"])
     [panel center];
   [panel setFrameAutosaveName:@"Inspector"];
 }
