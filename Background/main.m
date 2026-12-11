@@ -46,8 +46,8 @@ int main(int argc, const char *argv[])
     [NSDictionary dictionaryWithObject: [NSNumber numberWithBool: YES]
 				forKey: @"GSSuppressAppIcon"]];
   [NSApplication sharedApplication];
-  menu = AUTORELEASE([[NSMenu alloc] initWithTitle: @"Background"]);
-  [menu addItemWithTitle: @"Close"
+  menu = AUTORELEASE([[NSMenu alloc] initWithTitle: NSLocalizedString(@"Background", nil)]);
+  [menu addItemWithTitle: NSLocalizedString(@"Close", nil)
 		  action: @selector(performClose:)
 	   keyEquivalent: @"w"];
   [NSApp setMainMenu: menu];
