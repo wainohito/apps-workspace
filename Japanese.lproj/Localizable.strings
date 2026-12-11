@@ -397,7 +397,7 @@
 /* FVEject.m:240 */
 "it isn’t a disk the system manages" = "システムが管理するディスクではありません";
 
-/* FVInspector.m:148, FVInspector.m:295, FVInspector.m:595, FVInspector.m:610 */
+/* FVInspector.m:148, FVInspector.m:595, FVInspector.m:610 */
 "Inspector" = "インスペクタ";
 
 /* FVInspector.m:170 */
