@@ -590,22 +590,22 @@ FVMigrateFileViewerDefaults (void)
       [label setBezeled:NO];
       [label setDrawsBackground:NO];
       [general addSubview:label];
-      NSTabViewItem *item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"General", nil)]);
+      NSTabViewItem *item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:@"General"]);
       [item setLabel:NSLocalizedString(@"General", nil)];
       [item setView:general];
       [tabs addTabViewItem:item];
       desktopSettings = [[FVDesktopSettings alloc] initWithFrame:page];
-      item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Desktop", nil)]);
+      item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:@"Desktop"]);
       [item setLabel:NSLocalizedString(@"Desktop", nil)];
       [item setView:[desktopSettings view]];
       [tabs addTabViewItem:item];
       dockSettings = [[FVDockSettings alloc] initWithFrame:page];
-      item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Dock", nil)]);
+      item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:@"Dock"]);
       [item setLabel:NSLocalizedString(@"Dock", nil)];
       [item setView:[dockSettings view]];
       [tabs addTabViewItem:item];
       backgroundSettings = [[FVBackgroundSettings alloc] initWithFrame:page];
-      item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:NSLocalizedString(@"Background", nil)]);
+      item = AUTORELEASE ([[NSTabViewItem alloc] initWithIdentifier:@"Background"]);
       [item setLabel:NSLocalizedString(@"Background", nil)];
       [item setView:[backgroundSettings view]];
       [tabs addTabViewItem:item];
@@ -647,7 +647,7 @@ FVMigrateFileViewerDefaults (void)
   id view;
   while ((view = [e nextObject]) != nil)
     if ([view isKindOfClass:[NSTabView class]])
-      [view selectTabViewItemWithIdentifier:NSLocalizedString(@"Background", nil)];
+      [view selectTabViewItemWithIdentifier:@"Background"];
 }
 
 - (void)toggleThumbnails:(id)sender
