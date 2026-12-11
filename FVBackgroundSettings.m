@@ -205,7 +205,7 @@ FVBackgroundLabel (NSRect frame, NSString *text)
   CGFloat x = FVBoxInset + 220 + FVMargin, width = NSWidth (frame) - x - FVBoxInset;
   CGFloat y = top - FVFieldHeight; /* the bottom of the row laid out */
   CGFloat tick = 14; /* a slider's end labels, in the 10-point font */
-  [view addSubview:FVBackgroundLabel (NSMakeRect (x, y, width, FVFieldHeight), @"Speed:")];
+  [view addSubview:FVBackgroundLabel (NSMakeRect (x, y, width, FVFieldHeight), NSLocalizedString(@"Speed:", nil))];
   y -= FVLabelGap + FVFieldHeight;
   speedSlider = [[NSSlider alloc] initWithFrame:NSMakeRect (x, y, width, FVFieldHeight)];
   /* Faster to the right: the slider runs over the negated delay. */
@@ -243,7 +243,7 @@ FVBackgroundLabel (NSRect frame, NSString *text)
   /* Solid Color: its colours in place of Options. */
   y -= FVFieldHeight;
   colorLabel = RETAIN (FVBackgroundLabel (NSMakeRect (x, y, width, FVFieldHeight),
-                                          @"Color:"));
+                                          NSLocalizedString(@"Color:", nil)));
   [view addSubview:colorLabel];
   colorCircles = [[FVColorCircles alloc]
       initWithFrame:NSMakeRect (x - FVRing, y - FVLabelGap - (FVCircle + 2 * FVRing),

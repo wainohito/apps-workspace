@@ -1,1323 +1,1353 @@
-/* src/apps-workspace/FVApplication.m:136, src/apps-workspace/FVApplication.m:329 */
+/* FVApplication.m:136, FVApplication.m:329 */
 "Window" = "Window";
 
-/* src/apps-workspace/FVApplication.m:228, src/apps-workspace/FVApplication.m:282, src/apps-workspace/FVDesktop.m:1385, src/apps-workspace/FVEject.m:147, src/apps-workspace/FVOperations.m:60, src/apps-workspace/FVWindow.m:3480, src/apps-workspace/FVWindow.m:3704, src/apps-workspace/FVWindow.m:3826 */
+/* FVApplication.m:282, FVDesktop.m:1385, FVEject.m:147, FVOperations.m:60, FVWindow.m:3480, FVWindow.m:3704, FVWindow.m:3826 */
 "Workspace" = "Workspace";
 
-/* src/apps-workspace/FVApplication.m:283 */
+/* FVApplication.m:283 */
 "About Workspace" = "About Workspace";
 
-/* src/apps-workspace/FVApplication.m:286 */
+/* FVApplication.m:286 */
 "Preferences…" = "Preferences…";
 
-/* src/apps-workspace/FVApplication.m:289, src/apps-workspace/FVApplication.m:300, src/apps-workspace/FVDesktop.m:1080, src/apps-workspace/FVModel.m:419, src/apps-workspace/FVPanels.m:434, src/apps-workspace/FVWindow.m:3402 */
+/* FVApplication.m:289, FVApplication.m:300, FVDesktop.m:1080, FVModel.m:419, FVPanels.m:434, FVWindow.m:3402 */
 "File" = "File";
 
-/* src/apps-workspace/FVApplication.m:290 */
+/* FVApplication.m:290 */
 "New Window" = "New Window";
 
-/* src/apps-workspace/FVApplication.m:290, src/apps-workspace/FVDesktop.m:1083, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVPanels.m:815, src/apps-workspace/FVWindow.m:960, src/apps-workspace/FVWindow.m:2513, src/apps-workspace/FVWindow.m:3405, src/apps-workspace/FVWindow.m:3414, src/apps-workspace/FVWindow.m:3422 */
+/* FVApplication.m:290, FVDesktop.m:1083, FVDesktop.m:1089, FVPanels.m:815, FVWindow.m:960, FVWindow.m:2513, FVWindow.m:3405, FVWindow.m:3414, FVWindow.m:3422 */
 "Open" = "Open";
 
-/* src/apps-workspace/FVApplication.m:290, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVWindow.m:3405 */
+/* FVApplication.m:290, FVDesktop.m:1089, FVWindow.m:3405 */
 "Open With…" = "Open With…";
 
-/* src/apps-workspace/FVApplication.m:291 */
+/* FVApplication.m:291 */
 "Open Folder in New Window" = "Open Folder in New Window";
 
-/* src/apps-workspace/FVApplication.m:291, src/apps-workspace/FVWindow.m:3406 */
+/* FVApplication.m:291, FVWindow.m:3406 */
 "Show Package Contents" = "Show Package Contents";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVDesktop.m:1062, src/apps-workspace/FVWindow.m:3449, src/apps-workspace/FVWindow.m:3824 */
+/* FVApplication.m:292, FVDesktop.m:1062, FVWindow.m:3449, FVWindow.m:3824 */
 "New Folder" = "New Folder";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVWindow.m:3406, src/apps-workspace/FVWindow.m:3823 */
+/* FVApplication.m:292, FVDesktop.m:1089, FVWindow.m:3406, FVWindow.m:3823 */
 "Rename" = "Rename";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVApplication.m:306, src/apps-workspace/FVWindow.m:3414 */
+/* FVApplication.m:292, FVApplication.m:306, FVWindow.m:3414 */
 "Delete Permanently…" = "Delete Permanently…";
 
-/* src/apps-workspace/FVApplication.m:292, src/apps-workspace/FVDesktop.m:1084, src/apps-workspace/FVDesktop.m:1089, src/apps-workspace/FVWindow.m:3406, src/apps-workspace/FVWindow.m:3414, src/apps-workspace/FVWindow.m:3422 */
+/* FVApplication.m:292, FVDesktop.m:1084, FVDesktop.m:1089, FVWindow.m:3406, FVWindow.m:3414, FVWindow.m:3422 */
 "Get Info" = "Get Info";
 
-/* src/apps-workspace/FVApplication.m:293, src/apps-workspace/FVApplication.m:300, src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVWindow.m:3407 */
+/* FVApplication.m:293, FVApplication.m:300, FVDesktop.m:1090, FVWindow.m:3407 */
 "Add to Favorites" = "Add to Favorites";
 
-/* src/apps-workspace/FVApplication.m:293, src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVWindow.m:3406 */
+/* FVApplication.m:293, FVDesktop.m:1090, FVWindow.m:3406 */
 "Add to Dock" = "Add to Dock";
 
-/* src/apps-workspace/FVApplication.m:293 */
+/* FVApplication.m:293 */
 "Close" = "Close";
 
-/* src/apps-workspace/FVApplication.m:303 */
+/* FVApplication.m:303 */
 "Edit" = "Edit";
 
-/* src/apps-workspace/FVApplication.m:304 */
+/* FVApplication.m:304 */
 "Undo Last Safe Operation" = "Undo Last Safe Operation";
 
-/* src/apps-workspace/FVApplication.m:304 */
+/* FVApplication.m:304 */
 "Cut" = "Cut";
 
-/* src/apps-workspace/FVApplication.m:304, src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVPanels.m:513, src/apps-workspace/FVWindow.m:3407, src/apps-workspace/FVWindow.m:3822 */
+/* FVApplication.m:304, FVDesktop.m:1090, FVPanels.m:513, FVWindow.m:3407, FVWindow.m:3822 */
 "Copy" = "Copy";
 
-/* src/apps-workspace/FVApplication.m:304 */
+/* FVApplication.m:304 */
 "Paste" = "Paste";
 
-/* src/apps-workspace/FVApplication.m:305 */
+/* FVApplication.m:305 */
 "Select All" = "Select All";
 
-/* src/apps-workspace/FVApplication.m:305 */
+/* FVApplication.m:305 */
 "Copy Path" = "Copy Path";
 
-/* src/apps-workspace/FVApplication.m:305, src/apps-workspace/FVDesktop.m:1091, src/apps-workspace/FVWindow.m:3407, src/apps-workspace/FVWindow.m:3822 */
+/* FVApplication.m:305, FVDesktop.m:1091, FVWindow.m:3407, FVWindow.m:3822 */
 "Duplicate" = "Duplicate";
 
-/* src/apps-workspace/FVApplication.m:305 */
+/* FVApplication.m:305 */
 "Move To…" = "Move To…";
 
-/* src/apps-workspace/FVApplication.m:306, src/apps-workspace/FVDesktop.m:1091, src/apps-workspace/FVWindow.m:3407, src/apps-workspace/FVWindow.m:3823 */
+/* FVApplication.m:306, FVDesktop.m:1091, FVWindow.m:3407, FVWindow.m:3823 */
 "Move to Trash" = "Move to Trash";
 
-/* src/apps-workspace/FVApplication.m:306, src/apps-workspace/FVWindow.m:3415, src/apps-workspace/FVWindow.m:3445 */
+/* FVApplication.m:306, FVWindow.m:3415, FVWindow.m:3445 */
 "Empty Trash…" = "Empty Trash…";
 
-/* src/apps-workspace/FVApplication.m:307 */
+/* FVApplication.m:307 */
 "Cancel Work" = "Cancel Work";
 
-/* src/apps-workspace/FVApplication.m:312 */
+/* FVApplication.m:312 */
 "View" = "View";
 
-/* src/apps-workspace/FVApplication.m:313, src/apps-workspace/FVWindow.m:1501 */
+/* FVApplication.m:313, FVWindow.m:1501 */
 "List" = "List";
 
-/* src/apps-workspace/FVApplication.m:313, src/apps-workspace/FVWindow.m:1502 */
+/* FVApplication.m:313, FVWindow.m:1502 */
 "Columns" = "Columns";
 
-/* src/apps-workspace/FVApplication.m:313, src/apps-workspace/FVWindow.m:1503 */
+/* FVApplication.m:313, FVWindow.m:1503 */
 "Icons" = "Icons";
 
-/* src/apps-workspace/FVApplication.m:313 */
+/* FVApplication.m:313 */
 "Larger Icons" = "Larger Icons";
 
-/* src/apps-workspace/FVApplication.m:314 */
+/* FVApplication.m:314 */
 "Smaller Icons" = "Smaller Icons";
 
-/* src/apps-workspace/FVApplication.m:314 */
+/* FVApplication.m:314 */
 "Show Hidden Files" = "Show Hidden Files";
 
-/* src/apps-workspace/FVApplication.m:314 */
+/* FVApplication.m:314 */
 "Folders First" = "Folders First";
 
-/* src/apps-workspace/FVApplication.m:315, src/apps-workspace/FVWindow.m:1499 */
+/* FVApplication.m:315, FVWindow.m:1499 */
 "Refresh" = "Refresh";
 
-/* src/apps-workspace/FVApplication.m:315, src/apps-workspace/FVWindow.m:1515 */
+/* FVApplication.m:315, FVWindow.m:1515 */
 "Search" = "Search";
 
-/* src/apps-workspace/FVApplication.m:320, src/apps-workspace/FVApplication.m:327, src/apps-workspace/FVWindow.m:730 */
+/* FVApplication.m:320, FVApplication.m:327, FVWindow.m:730 */
 "Go" = "Go";
 
-/* src/apps-workspace/FVApplication.m:321, src/apps-workspace/FVWindow.m:1495 */
+/* FVApplication.m:321, FVWindow.m:1495 */
 "Back" = "Back";
 
-/* src/apps-workspace/FVApplication.m:321, src/apps-workspace/FVWindow.m:1496 */
+/* FVApplication.m:321, FVWindow.m:1496 */
 "Forward" = "Forward";
 
-/* src/apps-workspace/FVApplication.m:321 */
+/* FVApplication.m:321 */
 "Parent Folder" = "Parent Folder";
 
-/* src/apps-workspace/FVApplication.m:321, src/apps-workspace/FVWindow.m:1498 */
+/* FVApplication.m:321, FVWindow.m:1498 */
 "Home" = "Home";
 
-/* src/apps-workspace/FVApplication.m:322 */
+/* FVApplication.m:322 */
 "Go to Folder…" = "Go to Folder…";
 
-/* src/apps-workspace/FVApplication.m:322, src/apps-workspace/FVApplication.m:327, src/apps-workspace/FVRewind.m:1449, src/apps-workspace/FVRewind.m:1453, src/apps-workspace/FVRewind.m:1460, src/apps-workspace/FVWindow.m:1506 */
+/* FVApplication.m:322, FVApplication.m:327, FVRewind.m:1449, FVRewind.m:1453, FVRewind.m:1460, FVWindow.m:1506 */
 "Rewind" = "Rewind";
 
-/* src/apps-workspace/FVApplication.m:329 */
+/* FVApplication.m:329 */
 "Minimize" = "Minimize";
 
-/* src/apps-workspace/FVApplication.m:334 */
+/* FVApplication.m:334 */
 "Help" = "Help";
 
-/* src/apps-workspace/FVApplication.m:334 */
+/* FVApplication.m:334 */
 "Workspace Help" = "Workspace Help";
 
-/* src/apps-workspace/FVApplication.m:551 */
+/* FVApplication.m:551 */
 "Preferences" = "Preferences";
 
-/* src/apps-workspace/FVApplication.m:569 */
+/* FVApplication.m:569 */
 "Show thumbnails" = "Show thumbnails";
 
-/* src/apps-workspace/FVApplication.m:578 */
+/* FVApplication.m:578 */
 "Show hidden files and directories" = "Show hidden files and directories";
 
-/* src/apps-workspace/FVApplication.m:586 */
+/* FVApplication.m:586 */
 "Changes apply to all open windows." = "Changes apply to all open windows.";
 
-/* src/apps-workspace/FVApplication.m:593, src/apps-workspace/FVApplication.m:594 */
+/* FVApplication.m:594 */
 "General" = "General";
 
-/* src/apps-workspace/FVApplication.m:598, src/apps-workspace/FVApplication.m:599, src/apps-workspace/FVDesktop.m:1061, src/apps-workspace/FVDesktop.m:1221, src/apps-workspace/FVDesktop.m:1266 */
+/* FVApplication.m:599, FVDesktop.m:1061, FVDesktop.m:1221, FVDesktop.m:1266 */
 "Desktop" = "Desktop";
 
-/* src/apps-workspace/FVApplication.m:603, src/apps-workspace/FVApplication.m:604 */
+/* FVApplication.m:604 */
 "Dock" = "Dock";
 
-/* src/apps-workspace/FVApplication.m:608, src/apps-workspace/FVApplication.m:609, src/apps-workspace/FVApplication.m:650 */
+/* FVApplication.m:609 */
 "Background" = "Background";
 
-/* src/apps-workspace/FVBackgroundSettings.m:186 */
+/* FVBackgroundSettings.m:186 */
 "Desktop background:" = "Desktop background:";
 
-/* src/apps-workspace/FVBackgroundSettings.m:218 */
+/* FVBackgroundSettings.m:208 */
+"Speed:" = "Speed:";
+
+/* FVBackgroundSettings.m:218 */
 "Slow" = "Slow";
 
-/* src/apps-workspace/FVBackgroundSettings.m:221 */
+/* FVBackgroundSettings.m:221 */
 "Fast" = "Fast";
 
-/* src/apps-workspace/FVBackgroundSettings.m:230 */
+/* FVBackgroundSettings.m:230 */
 "Show on every display" = "Show on every display";
 
-/* src/apps-workspace/FVBackgroundSettings.m:238 */
+/* FVBackgroundSettings.m:238 */
 "Options…" = "Options…";
 
-/* src/apps-workspace/FVBackgroundSettings.m:267 */
+/* FVBackgroundSettings.m:246 */
+"Color:" = "Color:";
+
+/* FVBackgroundSettings.m:267 */
 "Backgrounds are InnerSpace modules, installed in\nLibrary/InnerSpace. Changes apply at once." = "Backgrounds are InnerSpace modules, installed in\nLibrary/InnerSpace. Changes apply at once.";
 
-/* src/apps-workspace/FVBackgroundSettings.m:326 */
+/* FVBackgroundSettings.m:326 */
 "Color in Light:" = "Color in Light:";
 
-/* src/apps-workspace/FVBackgroundSettings.m:326 */
+/* FVBackgroundSettings.m:326 */
 "Color in Dark:" = "Color in Dark:";
 
-/* src/apps-workspace/FVDesktop.m:1063, src/apps-workspace/FVWindow.m:3451 */
+/* FVDesktop.m:1063, FVWindow.m:3451 */
 "Paste Item" = "Paste Item";
 
-/* src/apps-workspace/FVDesktop.m:1064 */
+/* FVDesktop.m:1064 */
 "Clean Up" = "Clean Up";
 
-/* src/apps-workspace/FVDesktop.m:1065, src/apps-workspace/FVDesktop.m:1070 */
+/* FVDesktop.m:1065, FVDesktop.m:1070 */
 "Sort By" = "Sort By";
 
-/* src/apps-workspace/FVDesktop.m:1066, src/apps-workspace/FVWindow.m:1565 */
+/* FVDesktop.m:1066, FVWindow.m:1565 */
 "Name" = "Name";
 
-/* src/apps-workspace/FVDesktop.m:1067, src/apps-workspace/FVWindow.m:1565 */
+/* FVDesktop.m:1067, FVWindow.m:1565 */
 "Kind" = "Kind";
 
-/* src/apps-workspace/FVDesktop.m:1068 */
+/* FVDesktop.m:1068 */
 "Date Modified" = "Date Modified";
 
-/* src/apps-workspace/FVDesktop.m:1071 */
+/* FVDesktop.m:1071 */
 "Change Background…" = "Change Background…";
 
-/* src/apps-workspace/FVDesktop.m:1086, src/apps-workspace/FVWindow.m:960, src/apps-workspace/FVWindow.m:3422 */
+/* FVDesktop.m:1086, FVWindow.m:960, FVWindow.m:3422 */
 "Eject" = "Eject";
 
-/* src/apps-workspace/FVDesktop.m:1090, src/apps-workspace/FVWindow.m:3406 */
+/* FVDesktop.m:1090, FVWindow.m:3406 */
 "Make Alias" = "Make Alias";
 
-/* src/apps-workspace/FVDesktop.m:1090 */
+/* FVDesktop.m:1090 */
 "Show in File Viewer" = "Show in File Viewer";
 
-/* src/apps-workspace/FVDesktop.m:1261, src/apps-workspace/FVWindow.m:3107 */
+/* FVDesktop.m:1261, FVWindow.m:3107 */
 "New Folder %lu" = "New Folder %lu";
 
-/* src/apps-workspace/FVDesktop.m:1385 */
+/* FVDesktop.m:1385 */
 "Can’t Rename" = "Can’t Rename";
 
-/* src/apps-workspace/FVDesktopSettings.m:126 */
+/* FVDesktopSettings.m:126 */
 "NeXT miniwindows" = "NeXT miniwindows";
 
-/* src/apps-workspace/FVDesktopSettings.m:126 */
+/* FVDesktopSettings.m:126 */
 "WindowServer previews" = "WindowServer previews";
 
-/* src/apps-workspace/FVDesktopSettings.m:127 */
+/* FVDesktopSettings.m:127 */
 "Into the Dock" = "Into the Dock";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Right" = "Right";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Left" = "Left";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Top" = "Top";
 
-/* src/apps-workspace/FVDesktopSettings.m:129 */
+/* FVDesktopSettings.m:129 */
 "Bottom" = "Bottom";
 
-/* src/apps-workspace/FVDesktopSettings.m:131 */
+/* FVDesktopSettings.m:131 */
 "Mac (menu bar)" = "Mac (menu bar)";
 
-/* src/apps-workspace/FVDesktopSettings.m:132 */
+/* FVDesktopSettings.m:132 */
 "Windows (in each window)" = "Windows (in each window)";
 
-/* src/apps-workspace/FVDesktopSettings.m:134 */
+/* FVDesktopSettings.m:134 */
 "Original NeXT" = "Original NeXT";
 
-/* src/apps-workspace/FVDesktopSettings.m:134, src/apps-workspace/FVDesktopSettings.m:136, src/apps-workspace/FVDesktopSettings.m:140, src/apps-workspace/FVDesktopSettings.m:574 */
+/* FVDesktopSettings.m:134, FVDesktopSettings.m:136, FVDesktopSettings.m:140, FVDesktopSettings.m:574 */
 "Mac" = "Mac";
 
-/* src/apps-workspace/FVDesktopSettings.m:134, src/apps-workspace/FVDesktopSettings.m:136, src/apps-workspace/FVDesktopSettings.m:140, src/apps-workspace/FVDesktopSettings.m:574 */
+/* FVDesktopSettings.m:134, FVDesktopSettings.m:136, FVDesktopSettings.m:140, FVDesktopSettings.m:574 */
 "Windows" = "Windows";
 
-/* src/apps-workspace/FVDesktopSettings.m:138 */
+/* FVDesktopSettings.m:138 */
 "Dark" = "Dark";
 
-/* src/apps-workspace/FVDesktopSettings.m:138 */
+/* FVDesktopSettings.m:138 */
 "Light" = "Light";
 
-/* src/apps-workspace/FVDesktopSettings.m:142 */
+/* FVDesktopSettings.m:142 */
 "Files and folders" = "Files and folders";
 
-/* src/apps-workspace/FVDesktopSettings.m:142 */
+/* FVDesktopSettings.m:142 */
 "Files, folders and disks" = "Files, folders and disks";
 
-/* src/apps-workspace/FVDesktopSettings.m:572 */
+/* FVDesktopSettings.m:572 */
 "Choose your style:" = "Choose your style:";
 
-/* src/apps-workspace/FVDesktopSettings.m:596 */
+/* FVDesktopSettings.m:596 */
 "Dock position:" = "Dock position:";
 
-/* src/apps-workspace/FVDesktopSettings.m:601 */
+/* FVDesktopSettings.m:601 */
 "Menu style:" = "Menu style:";
 
-/* src/apps-workspace/FVDesktopSettings.m:603 */
+/* FVDesktopSettings.m:603 */
 "Minimize windows:" = "Minimize windows:";
 
-/* src/apps-workspace/FVDesktopSettings.m:611 */
+/* FVDesktopSettings.m:611 */
 "Dock style:" = "Dock style:";
 
-/* src/apps-workspace/FVDesktopSettings.m:616 */
+/* FVDesktopSettings.m:616 */
 "Scroller style:" = "Scroller style:";
 
-/* src/apps-workspace/FVDesktopSettings.m:618 */
+/* FVDesktopSettings.m:618 */
 "Window style:" = "Window style:";
 
-/* src/apps-workspace/FVDesktopSettings.m:622 */
+/* FVDesktopSettings.m:620 */
+"Appearance:" = "Appearance:";
+
+/* FVDesktopSettings.m:622 */
 "Desktop icons:" = "Desktop icons:";
 
-/* src/apps-workspace/FVDesktopSettings.m:626 */
+/* FVDesktopSettings.m:626 */
 "The theme sets the defaults; changes apply at once." = "The theme sets the defaults; changes apply at once.";
 
-/* src/apps-workspace/FVDesktopSettings.m:695 */
+/* FVDesktopSettings.m:695 */
 "Use style default (%@)" = "Use style default (%@)";
 
-/* src/apps-workspace/FVDesktopSettings.m:696 */
+/* FVDesktopSettings.m:696 */
 "Use theme default (%@)" = "Use theme default (%@)";
 
-/* src/apps-workspace/FVDesktopSettings.m:709 */
+/* FVDesktopSettings.m:709 */
 "The Dock can't be at the top with the Mac menu bar." = "The Dock can't be at the top with the Mac menu bar.";
 
-/* src/apps-workspace/FVDesktopSettings.m:718 */
+/* FVDesktopSettings.m:718 */
 "%@ pixels" = "%@ pixels";
 
-/* src/apps-workspace/FVDockSettings.m:64 */
+/* FVDockSettings.m:64 */
 "Bluetooth" = "Bluetooth";
 
-/* src/apps-workspace/FVDockSettings.m:65 */
+/* FVDockSettings.m:65 */
 "Battery" = "Battery";
 
-/* src/apps-workspace/FVDockSettings.m:66 */
+/* FVDockSettings.m:66 */
 "Sound" = "Sound";
 
-/* src/apps-workspace/FVDockSettings.m:67 */
+/* FVDockSettings.m:67 */
 "Input source" = "Input source";
 
-/* src/apps-workspace/FVDockSettings.m:68 */
+/* FVDockSettings.m:68 */
 "Clock" = "Clock";
 
-/* src/apps-workspace/FVDockSettings.m:165 */
+/* FVDockSettings.m:161 */
+"Size:" = "Size:";
+
+/* FVDockSettings.m:165 */
 "Small" = "Small";
 
-/* src/apps-workspace/FVDockSettings.m:168 */
+/* FVDockSettings.m:168 */
 "Large" = "Large";
 
-/* src/apps-workspace/FVDockSettings.m:184 */
+/* FVDockSettings.m:174 */
+"Magnification:" = "Magnification:";
+
+/* FVDockSettings.m:184 */
 "Restore Defaults" = "Restore Defaults";
 
-/* src/apps-workspace/FVDockSettings.m:195 */
+/* FVDockSettings.m:190 */
+"Dots:" = "Dots:";
+
+/* FVDockSettings.m:195 */
 "Under open applications" = "Under open applications";
 
-/* src/apps-workspace/FVDockSettings.m:196 */
+/* FVDockSettings.m:196 */
 "Under applications not open" = "Under applications not open";
 
-/* src/apps-workspace/FVDockSettings.m:202 */
+/* FVDockSettings.m:202 */
 "Animate opening applications" = "Animate opening applications";
 
-/* src/apps-workspace/FVDockSettings.m:206 */
+/* FVDockSettings.m:206 */
 "Bounce when an application needs attention" = "Bounce when an application needs attention";
 
-/* src/apps-workspace/FVDockSettings.m:210 */
+/* FVDockSettings.m:210 */
 "Open applications with a single click" = "Open applications with a single click";
 
-/* src/apps-workspace/FVDockSettings.m:217 */
+/* FVDockSettings.m:217 */
 "Status extras" = "Status extras";
 
-/* src/apps-workspace/FVDockSettings.m:223 */
+/* FVDockSettings.m:223 */
 "Show in the Dock or menu bar:" = "Show in the Dock or menu bar:";
 
-/* src/apps-workspace/FVEject.m:140 */
+/* FVEject.m:140 */
 "The disk “%@” wasn’t ejected because one or more programs may be using it." = "The disk “%@” wasn’t ejected because one or more programs may be using it.";
 
-/* src/apps-workspace/FVEject.m:143 */
+/* FVEject.m:143 */
 "You don’t have permission to eject “%@”." = "You don’t have permission to eject “%@”.";
 
-/* src/apps-workspace/FVEject.m:145 */
+/* FVEject.m:145 */
 "The disk “%@” wasn’t ejected%@" = "The disk “%@” wasn’t ejected%@";
 
-/* src/apps-workspace/FVEject.m:147 */
+/* FVEject.m:147 */
 "Disk Not Ejected" = "Disk Not Ejected";
 
-/* src/apps-workspace/FVEject.m:225 */
+/* FVEject.m:225 */
 "the disk service isn’t available" = "the disk service isn’t available";
 
-/* src/apps-workspace/FVEject.m:240 */
+/* FVEject.m:240 */
 "it isn’t a disk the system manages" = "it isn’t a disk the system manages";
 
-/* src/apps-workspace/FVInspector.m:148, src/apps-workspace/FVInspector.m:295, src/apps-workspace/FVInspector.m:595, src/apps-workspace/FVInspector.m:610 */
+/* FVInspector.m:148, FVInspector.m:295, FVInspector.m:595, FVInspector.m:610 */
 "Inspector" = "Inspector";
 
-/* src/apps-workspace/FVInspector.m:170 */
+/* FVInspector.m:170 */
 "Type a new name and press Return to rename." = "Type a new name and press Return to rename.";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:343, src/apps-workspace/FVInspector.m:440, src/apps-workspace/FVInspector.m:448, src/apps-workspace/FVInspector.m:450, src/apps-workspace/FVInspector.m:510, src/apps-workspace/FVInspector.m:514 */
+/* FVInspector.m:180, FVInspector.m:343, FVInspector.m:440, FVInspector.m:448, FVInspector.m:450, FVInspector.m:510, FVInspector.m:514 */
 "Size" = "Size";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:451, src/apps-workspace/FVInspector.m:515, src/apps-workspace/FVWindow.m:1594 */
+/* FVInspector.m:180, FVInspector.m:451, FVInspector.m:515, FVWindow.m:1594 */
 "Location" = "Location";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:454, src/apps-workspace/FVInspector.m:516 */
+/* FVInspector.m:180, FVInspector.m:454, FVInspector.m:516 */
 "Created" = "Created";
 
-/* src/apps-workspace/FVInspector.m:180, src/apps-workspace/FVInspector.m:455, src/apps-workspace/FVInspector.m:517, src/apps-workspace/FVWindow.m:1565, src/apps-workspace/FVWindow.m:1927 */
+/* FVInspector.m:180, FVInspector.m:455, FVInspector.m:517, FVWindow.m:1565, FVWindow.m:1927 */
 "Modified" = "Modified";
 
-/* src/apps-workspace/FVInspector.m:181, src/apps-workspace/FVInspector.m:457, src/apps-workspace/FVInspector.m:518 */
+/* FVInspector.m:181, FVInspector.m:457, FVInspector.m:518 */
 "Link to" = "Link to";
 
-/* src/apps-workspace/FVInspector.m:203 */
+/* FVInspector.m:203 */
 "Ownership and Permissions" = "Ownership and Permissions";
 
-/* src/apps-workspace/FVInspector.m:231 */
+/* FVInspector.m:208 */
+"Owner:" = "Owner:";
+
+/* FVInspector.m:219 */
+"Group:" = "Group:";
+
+/* FVInspector.m:231 */
 "Read" = "Read";
 
-/* src/apps-workspace/FVInspector.m:231 */
+/* FVInspector.m:231 */
 "Write" = "Write";
 
-/* src/apps-workspace/FVInspector.m:231 */
+/* FVInspector.m:231 */
 "Execute" = "Execute";
 
-/* src/apps-workspace/FVInspector.m:232 */
+/* FVInspector.m:232 */
 "Owner" = "Owner";
 
-/* src/apps-workspace/FVInspector.m:232 */
+/* FVInspector.m:232 */
 "Group" = "Group";
 
-/* src/apps-workspace/FVInspector.m:232 */
+/* FVInspector.m:232 */
 "Others" = "Others";
 
-/* src/apps-workspace/FVInspector.m:261 */
+/* FVInspector.m:261 */
 "%@ can %@" = "%@ can %@";
 
-/* src/apps-workspace/FVInspector.m:280 */
+/* FVInspector.m:280 */
 "Apply" = "Apply";
 
-/* src/apps-workspace/FVInspector.m:286 */
+/* FVInspector.m:286 */
 "Revert" = "Revert";
 
-/* src/apps-workspace/FVInspector.m:340 */
+/* FVInspector.m:340 */
 "%@ in %llu %@" = "%@ in %llu %@";
 
-/* src/apps-workspace/FVInspector.m:341, src/apps-workspace/FVPanels.m:568 */
+/* FVInspector.m:341, FVPanels.m:568 */
 "item" = "item";
 
-/* src/apps-workspace/FVInspector.m:341, src/apps-workspace/FVPanels.m:568 */
+/* FVInspector.m:341, FVPanels.m:568 */
 "items" = "items";
 
-/* src/apps-workspace/FVInspector.m:342, src/apps-workspace/FVInspector.m:514 */
+/* FVInspector.m:342, FVInspector.m:514 */
 "%@ in all" = "%@ in all";
 
-/* src/apps-workspace/FVInspector.m:440, src/apps-workspace/FVInspector.m:510 */
+/* FVInspector.m:440, FVInspector.m:510 */
 "Calculating…" = "Calculating…";
 
-/* src/apps-workspace/FVInspector.m:445 */
+/* FVInspector.m:445 */
 "%@ (%llu bytes)" = "%@ (%llu bytes)";
 
-/* src/apps-workspace/FVInspector.m:450, src/apps-workspace/FVModel.m:413, src/apps-workspace/FVModel.m:435, src/apps-workspace/FVPanels.m:486 */
+/* FVInspector.m:450, FVModel.m:413, FVModel.m:435, FVPanels.m:486 */
 "Unavailable" = "Unavailable";
 
-/* src/apps-workspace/FVInspector.m:453 */
+/* FVInspector.m:453 */
 "Unknown" = "Unknown";
 
-/* src/apps-workspace/FVInspector.m:463 */
+/* FVInspector.m:463 */
 "This item is no longer there." = "This item is no longer there.";
 
-/* src/apps-workspace/FVInspector.m:465 */
+/* FVInspector.m:465 */
 "A symbolic link has no permissions of its own; inspect the item it points to." = "A symbolic link has no permissions of its own; inspect the item it points to.";
 
-/* src/apps-workspace/FVInspector.m:469 */
+/* FVInspector.m:469 */
 "Only %@ or an administrator can change these." = "Only %@ or an administrator can change these.";
 
-/* src/apps-workspace/FVInspector.m:472 */
+/* FVInspector.m:472 */
 "Changes apply when you click Apply." = "Changes apply when you click Apply.";
 
-/* src/apps-workspace/FVInspector.m:473 */
+/* FVInspector.m:473 */
 "Changes apply when you click Apply. Only an administrator can change the owner." = "Changes apply when you click Apply. Only an administrator can change the owner.";
 
-/* src/apps-workspace/FVInspector.m:496, src/apps-workspace/FVPanels.m:169, src/apps-workspace/FVRewind.m:156 */
+/* FVInspector.m:496, FVPanels.m:169, FVRewind.m:156 */
 "%lu items" = "%lu items";
 
-/* src/apps-workspace/FVInspector.m:502 */
+/* FVInspector.m:502 */
 "%lu folder" = "%lu folder";
 
-/* src/apps-workspace/FVInspector.m:502 */
+/* FVInspector.m:502 */
 "%lu folders" = "%lu folders";
 
-/* src/apps-workspace/FVInspector.m:505 */
+/* FVInspector.m:505 */
 "%lu file" = "%lu file";
 
-/* src/apps-workspace/FVInspector.m:505 */
+/* FVInspector.m:505 */
 "%lu files" = "%lu files";
 
-/* src/apps-workspace/FVInspector.m:515 */
+/* FVInspector.m:515 */
 "Several folders" = "Several folders";
 
-/* src/apps-workspace/FVInspector.m:524 */
+/* FVInspector.m:524 */
 "Select one item to see or change its owner and permissions." = "Select one item to see or change its owner and permissions.";
 
-/* src/apps-workspace/FVInspector.m:595 */
+/* FVInspector.m:595 */
 "The change couldn’t be made." = "The change couldn’t be made.";
 
-/* src/apps-workspace/FVInspector.m:610 */
+/* FVInspector.m:610 */
 "The item couldn’t be renamed." = "The item couldn’t be renamed.";
 
-/* src/apps-workspace/FVModel.m:164 */
+/* FVModel.m:164 */
 "Today at %@" = "Today at %@";
 
-/* src/apps-workspace/FVModel.m:166 */
+/* FVModel.m:166 */
 "Yesterday at %@" = "Yesterday at %@";
 
-/* src/apps-workspace/FVModel.m:167 */
+/* FVModel.m:167 */
 "%@ at %@" = "%@ at %@";
 
-/* src/apps-workspace/FVModel.m:415, src/apps-workspace/FVModel.m:514 */
+/* FVModel.m:415, FVModel.m:514 */
 "Broken symbolic link" = "Broken symbolic link";
 
-/* src/apps-workspace/FVModel.m:415, src/apps-workspace/FVPanels.m:431 */
+/* FVModel.m:415, FVPanels.m:431 */
 "Symbolic link" = "Symbolic link";
 
-/* src/apps-workspace/FVModel.m:416, src/apps-workspace/FVWindow.m:3442 */
+/* FVModel.m:416, FVWindow.m:3442 */
 "Folder" = "Folder";
 
-/* src/apps-workspace/FVModel.m:418 */
+/* FVModel.m:418 */
 " file" = " file";
 
-/* src/apps-workspace/FVOperations.m:166 */
+/* FVOperations.m:166 */
 " copy" = " copy";
 
-/* src/apps-workspace/FVOperations.m:167 */
+/* FVOperations.m:167 */
 " copy %lu" = " copy %lu";
 
-/* src/apps-workspace/FVOperations.m:193 */
+/* FVOperations.m:193 */
 " (restored)" = " (restored)";
 
-/* src/apps-workspace/FVOperations.m:194 */
+/* FVOperations.m:194 */
 " (restored %lu)" = " (restored %lu)";
 
-/* src/apps-workspace/FVOperations.m:254 */
+/* FVOperations.m:254 */
 "Cancelled; source retained." = "Cancelled; source retained.";
 
-/* src/apps-workspace/FVOperations.m:267 */
+/* FVOperations.m:267 */
 "Cannot read complete symbolic link" = "Cannot read complete symbolic link";
 
-/* src/apps-workspace/FVOperations.m:274 */
+/* FVOperations.m:274 */
 "Cannot copy link: %s" = "Cannot copy link: %s";
 
-/* src/apps-workspace/FVOperations.m:281 */
+/* FVOperations.m:281 */
 "Cannot read %@: %s" = "Cannot read %@: %s";
 
-/* src/apps-workspace/FVOperations.m:286 */
+/* FVOperations.m:286 */
 "Source changed before opening" = "Source changed before opening";
 
-/* src/apps-workspace/FVOperations.m:293 */
+/* FVOperations.m:293 */
 "Cannot create %@: %s" = "Cannot create %@: %s";
 
-/* src/apps-workspace/FVOperations.m:349 */
+/* FVOperations.m:349 */
 "Copy of %@ incomplete: %s. Source retained." = "Copy of %@ incomplete: %s. Source retained.";
 
-/* src/apps-workspace/FVOperations.m:358 */
+/* FVOperations.m:358 */
 "Recursive directory cycle detected; source retained" = "Recursive directory cycle detected; source retained";
 
-/* src/apps-workspace/FVOperations.m:362 */
+/* FVOperations.m:362 */
 "Cannot read directory %@: %s" = "Cannot read directory %@: %s";
 
-/* src/apps-workspace/FVOperations.m:368 */
+/* FVOperations.m:368 */
 "Directory changed before opening" = "Directory changed before opening";
 
-/* src/apps-workspace/FVOperations.m:374 */
+/* FVOperations.m:374 */
 "Cannot enumerate directory" = "Cannot enumerate directory";
 
-/* src/apps-workspace/FVOperations.m:379 */
+/* FVOperations.m:379 */
 "Cannot create destination directory" = "Cannot create destination directory";
 
-/* src/apps-workspace/FVOperations.m:385 */
+/* FVOperations.m:385 */
 "Cannot open destination directory" = "Cannot open destination directory";
 
-/* src/apps-workspace/FVOperations.m:397 */
+/* FVOperations.m:397 */
 "Unrepresentable filename; source retained" = "Unrepresentable filename; source retained";
 
-/* src/apps-workspace/FVOperations.m:410 */
+/* FVOperations.m:410 */
 "Directory enumeration failed" = "Directory enumeration failed";
 
-/* src/apps-workspace/FVOperations.m:412 */
+/* FVOperations.m:412 */
 "Directory changed while copying; source retained" = "Directory changed while copying; source retained";
 
-/* src/apps-workspace/FVOperations.m:416 */
+/* FVOperations.m:416 */
 "Cannot preserve directory metadata" = "Cannot preserve directory metadata";
 
-/* src/apps-workspace/FVOperations.m:422 */
+/* FVOperations.m:422 */
 "Sockets, devices and FIFOs are not copied" = "Sockets, devices and FIFOs are not copied";
 
-/* src/apps-workspace/FVOperations.m:424 */
+/* FVOperations.m:424 */
 "Source changed during copy; source retained" = "Source changed during copy; source retained";
 
-/* src/apps-workspace/FVOperations.m:444 */
+/* FVOperations.m:444 */
 "Cannot open private staging directory" = "Cannot open private staging directory";
 
-/* src/apps-workspace/FVOperations.m:676 */
+/* FVOperations.m:676 */
 "Cancelled" = "Cancelled";
 
-/* src/apps-workspace/FVOperations.m:679 */
+/* FVOperations.m:679 */
 "Paths must be absolute and representable without embedded NUL characters" = "Paths must be absolute and representable without embedded NUL characters";
 
-/* src/apps-workspace/FVOperations.m:691 */
+/* FVOperations.m:691 */
 "Source and destination are the same file" = "Source and destination are the same file";
 
-/* src/apps-workspace/FVOperations.m:695 */
+/* FVOperations.m:695 */
 "A folder cannot be placed inside itself" = "A folder cannot be placed inside itself";
 
-/* src/apps-workspace/FVOperations.m:709 */
+/* FVOperations.m:709 */
 "Source identity changed during move; inspect retained destination %@" = "Source identity changed during move; inspect retained destination %@";
 
-/* src/apps-workspace/FVOperations.m:711 */
+/* FVOperations.m:711 */
 "Source changed during move; restored without overwriting" = "Source changed during move; restored without overwriting";
 
-/* src/apps-workspace/FVOperations.m:719 */
+/* FVOperations.m:719 */
 "Can’t write in “%@”: %s." = "Can’t write in “%@”: %s.";
 
-/* src/apps-workspace/FVOperations.m:727 */
+/* FVOperations.m:727 */
 "Cancelled before publication; source retained" = "Cancelled before publication; source retained";
 
-/* src/apps-workspace/FVOperations.m:738 */
+/* FVOperations.m:738 */
 "Cannot secure source for cross-filesystem move; source retained" = "Cannot secure source for cross-filesystem move; source retained";
 
-/* src/apps-workspace/FVOperations.m:741 */
+/* FVOperations.m:741 */
 "Source changed or move cancelled after copy; source retained" = "Source changed or move cancelled after copy; source retained";
 
-/* src/apps-workspace/FVOperations.m:744 */
+/* FVOperations.m:744 */
 "Cannot publish copy: %s" = "Cannot publish copy: %s";
 
-/* src/apps-workspace/FVOperations.m:750 */
+/* FVOperations.m:750 */
 "The original of “%@” is kept at %@ because its old name is now taken. Move it back yourself." = "The original of “%@” is kept at %@ because its old name is now taken. Move it back yourself.";
 
-/* src/apps-workspace/FVOperations.m:760 */
+/* FVOperations.m:760 */
 "Copy completed at %@, but source removal stopped (changed file, cancellation, or permissions). Remaining source data is at %@. Inspect both locations before cleanup." = "Copy completed at %@, but source removal stopped (changed file, cancellation, or permissions). Remaining source data is at %@. Inspect both locations before cleanup.";
 
-/* src/apps-workspace/FVOperations.m:769 */
+/* FVOperations.m:769 */
 "A temporary folder was left at %@ (%@). You can remove it." = "A temporary folder was left at %@ (%@). You can remove it.";
 
-/* src/apps-workspace/FVOperations.m:798 */
+/* FVOperations.m:798 */
 "The Trash can’t be made: %s." = "The Trash can’t be made: %s.";
 
-/* src/apps-workspace/FVOperations.m:802 */
+/* FVOperations.m:802 */
 "The Trash must be a folder of your own, and not a link." = "The Trash must be a folder of your own, and not a link.";
 
-/* src/apps-workspace/FVOperations.m:870 */
+/* FVOperations.m:870 */
 "Trash requires an absolute representable path" = "Trash requires an absolute representable path";
 
-/* src/apps-workspace/FVOperations.m:875 */
+/* FVOperations.m:875 */
 "Source or Trash filesystem is unavailable" = "Source or Trash filesystem is unavailable";
 
-/* src/apps-workspace/FVOperations.m:877 */
+/* FVOperations.m:877 */
 "Trash unavailable on this filesystem. No file was deleted; per-volume Trash is not implemented." = "Trash unavailable on this filesystem. No file was deleted; per-volume Trash is not implemented.";
 
-/* src/apps-workspace/FVOperations.m:883 */
+/* FVOperations.m:883 */
 "Cannot trash Trash or one of its ancestors/items" = "Cannot trash Trash or one of its ancestors/items";
 
-/* src/apps-workspace/FVOperations.m:887 */
+/* FVOperations.m:887 */
 "Trash failed: %s. Source retained." = "Trash failed: %s. Source retained.";
 
-/* src/apps-workspace/FVOperations.m:926 */
+/* FVOperations.m:926 */
 "“%@” is no longer there." = "“%@” is no longer there.";
 
-/* src/apps-workspace/FVOperations.m:931 */
+/* FVOperations.m:931 */
 "You can’t change the owner or group of “%@”." = "You can’t change the owner or group of “%@”.";
 
-/* src/apps-workspace/FVOperations.m:932 */
+/* FVOperations.m:932 */
 "The owner of “%@” couldn’t be changed: %s." = "The owner of “%@” couldn’t be changed: %s.";
 
-/* src/apps-workspace/FVOperations.m:939 */
+/* FVOperations.m:939 */
 "A symbolic link’s permissions can’t be changed." = "A symbolic link’s permissions can’t be changed.";
 
-/* src/apps-workspace/FVOperations.m:942 */
+/* FVOperations.m:942 */
 "You can’t change the permissions of “%@”." = "You can’t change the permissions of “%@”.";
 
-/* src/apps-workspace/FVOperations.m:943 */
+/* FVOperations.m:943 */
 "The permissions of “%@” couldn’t be changed: %s." = "The permissions of “%@” couldn’t be changed: %s.";
 
-/* src/apps-workspace/FVOperations.m:955 */
+/* FVOperations.m:955 */
 "Undo target is unavailable" = "Undo target is unavailable";
 
-/* src/apps-workspace/FVOperations.m:958 */
+/* FVOperations.m:958 */
 "Undo refused: the item changed since the operation" = "Undo refused: the item changed since the operation";
 
-/* src/apps-workspace/FVOperations.m:965 */
+/* FVOperations.m:965 */
 "Undo failed without overwriting anything: %s" = "Undo failed without overwriting anything: %s";
 
-/* src/apps-workspace/FVOperations.m:975 */
+/* FVOperations.m:975 */
 "Undo stopped; inspect retained item at %@" = "Undo stopped; inspect retained item at %@";
 
-/* src/apps-workspace/FVOperations.m:976 */
+/* FVOperations.m:976 */
 "Undo refused: item changed or folder is no longer empty" = "Undo refused: item changed or folder is no longer empty";
 
-/* src/apps-workspace/FVOperations.m:1030 */
+/* FVOperations.m:1030 */
 "The name can’t be used on this file system." = "The name can’t be used on this file system.";
 
-/* src/apps-workspace/FVOperations.m:1074 */
+/* FVOperations.m:1074 */
 "The item or the one it would replace changed before it could be handled." = "The item or the one it would replace changed before it could be handled.";
 
-/* src/apps-workspace/FVOperations.m:1080 */
+/* FVOperations.m:1080 */
 "Source and destination are the same file." = "Source and destination are the same file.";
 
-/* src/apps-workspace/FVOperations.m:1126 */
+/* FVOperations.m:1126 */
 "The item there now couldn’t be moved to the Trash, so nothing was replaced." = "The item there now couldn’t be moved to the Trash, so nothing was replaced.";
 
-/* src/apps-workspace/FVOperations.m:1135 */
+/* FVOperations.m:1135 */
 "Workspace replaced item" = "Workspace replaced item";
 
-/* src/apps-workspace/FVOperations.m:1138 */
+/* FVOperations.m:1138 */
 "The existing item couldn’t be set aside, so nothing was replaced." = "The existing item couldn’t be set aside, so nothing was replaced.";
 
-/* src/apps-workspace/FVOperations.m:1143 */
+/* FVOperations.m:1143 */
 "The replaced “%@” is kept as “%@” in %@. Folders aren’t merged; remove it when you no longer need it." = "The replaced “%@” is kept as “%@” in %@. Folders aren’t merged; remove it when you no longer need it.";
 
-/* src/apps-workspace/FVPanels.m:90 */
+/* FVPanels.m:90 */
 "%llu byte" = "%llu byte";
 
-/* src/apps-workspace/FVPanels.m:90 */
+/* FVPanels.m:90 */
 "%llu bytes" = "%llu bytes";
 
-/* src/apps-workspace/FVPanels.m:222 */
+/* FVPanels.m:222 */
 "Processes" = "Processes";
 
-/* src/apps-workspace/FVPanels.m:262 */
+/* FVPanels.m:262 */
 "Copying %@ to %@" = "Copying %@ to %@";
 
-/* src/apps-workspace/FVPanels.m:264 */
+/* FVPanels.m:264 */
 "Moving %@ to %@" = "Moving %@ to %@";
 
-/* src/apps-workspace/FVPanels.m:266 */
+/* FVPanels.m:266 */
 "Restoring %@ to %@" = "Restoring %@ to %@";
 
-/* src/apps-workspace/FVPanels.m:268 */
+/* FVPanels.m:268 */
 "Duplicating %@" = "Duplicating %@";
 
-/* src/apps-workspace/FVPanels.m:270 */
+/* FVPanels.m:270 */
 "Moving %@ to the Trash" = "Moving %@ to the Trash";
 
-/* src/apps-workspace/FVPanels.m:272 */
+/* FVPanels.m:272 */
 "Deleting %@" = "Deleting %@";
 
-/* src/apps-workspace/FVPanels.m:300, src/apps-workspace/FVPanels.m:335, src/apps-workspace/FVPanels.m:573 */
+/* FVPanels.m:300, FVPanels.m:335, FVPanels.m:573 */
 "Stop" = "Stop";
 
-/* src/apps-workspace/FVPanels.m:308, src/apps-workspace/FVPanels.m:344 */
+/* FVPanels.m:308, FVPanels.m:344 */
 "Preparing…" = "Preparing…";
 
-/* src/apps-workspace/FVPanels.m:361 */
+/* FVPanels.m:361 */
 "%@ of %@" = "%@ of %@";
 
-/* src/apps-workspace/FVPanels.m:363 */
+/* FVPanels.m:363 */
 "%@ of %@ items" = "%@ of %@ items";
 
-/* src/apps-workspace/FVPanels.m:365 */
+/* FVPanels.m:365 */
 "%lu of %lu" = "%lu of %lu";
 
-/* src/apps-workspace/FVPanels.m:378, src/apps-workspace/FVWindow.m:3738, src/apps-workspace/FVWindow.m:3762 */
+/* FVPanels.m:378, FVWindow.m:3738, FVWindow.m:3762 */
 "Stopping…" = "Stopping…";
 
-/* src/apps-workspace/FVPanels.m:380 */
+/* FVPanels.m:380 */
 "Stopping. Items already finished stay where they are." = "Stopping. Items already finished stay where they are.";
 
-/* src/apps-workspace/FVPanels.m:407 */
+/* FVPanels.m:407 */
 "Unknown date" = "Unknown date";
 
-/* src/apps-workspace/FVPanels.m:427 */
+/* FVPanels.m:427 */
 "Folder, %lu item" = "Folder, %lu item";
 
-/* src/apps-workspace/FVPanels.m:427 */
+/* FVPanels.m:427 */
 "Folder, %lu items" = "Folder, %lu items";
 
-/* src/apps-workspace/FVPanels.m:434 */
+/* FVPanels.m:434 */
 "%@ file" = "%@ file";
 
-/* src/apps-workspace/FVPanels.m:465 */
+/* FVPanels.m:465 */
 " — newer" = " — newer";
 
-/* src/apps-workspace/FVPanels.m:490 */
+/* FVPanels.m:490 */
 "Modified %@" = "Modified %@";
 
-/* src/apps-workspace/FVPanels.m:513, src/apps-workspace/FVWindow.m:3597, src/apps-workspace/FVWindow.m:3822 */
+/* FVPanels.m:513, FVWindow.m:3597, FVWindow.m:3822 */
 "Move" = "Move";
 
-/* src/apps-workspace/FVPanels.m:520 */
+/* FVPanels.m:520 */
 "An item named “%@” already exists in “%@”." = "An item named “%@” already exists in “%@”.";
 
-/* src/apps-workspace/FVPanels.m:530 */
+/* FVPanels.m:530 */
 "Do you want to replace it with the one you’re %@?" = "Do you want to replace it with the one you’re %@?";
 
-/* src/apps-workspace/FVPanels.m:531 */
+/* FVPanels.m:531 */
 "moving" = "moving";
 
-/* src/apps-workspace/FVPanels.m:531 */
+/* FVPanels.m:531 */
 "copying" = "copying";
 
-/* src/apps-workspace/FVPanels.m:542 */
+/* FVPanels.m:542 */
 "Existing item" = "Existing item";
 
-/* src/apps-workspace/FVPanels.m:547 */
+/* FVPanels.m:547 */
 "Item you’re moving" = "Item you’re moving";
 
-/* src/apps-workspace/FVPanels.m:547 */
+/* FVPanels.m:547 */
 "Item you’re copying" = "Item you’re copying";
 
-/* src/apps-workspace/FVPanels.m:555 */
+/* FVPanels.m:555 */
 "Replace keeps the old item beside the new one, named “Workspace replaced item…”. Folders are replaced, not merged." = "Replace keeps the old item beside the new one, named “Workspace replaced item…”. Folders are replaced, not merged.";
 
-/* src/apps-workspace/FVPanels.m:566 */
+/* FVPanels.m:566 */
 "Apply to all (%lu more %@)" = "Apply to all (%lu more %@)";
 
-/* src/apps-workspace/FVPanels.m:573, src/apps-workspace/FVRewind.m:719 */
+/* FVPanels.m:573, FVRewind.m:719 */
 "Keep Both" = "Keep Both";
 
-/* src/apps-workspace/FVPanels.m:573, src/apps-workspace/FVRewind.m:719 */
+/* FVPanels.m:573, FVRewind.m:719 */
 "Skip" = "Skip";
 
-/* src/apps-workspace/FVPanels.m:573, src/apps-workspace/FVRewind.m:719 */
+/* FVPanels.m:573, FVRewind.m:719 */
 "Replace" = "Replace";
 
-/* src/apps-workspace/FVPanels.m:688 */
+/* FVPanels.m:688 */
 "Recommended" = "Recommended";
 
-/* src/apps-workspace/FVPanels.m:694 */
+/* FVPanels.m:694 */
 "Other Applications" = "Other Applications";
 
-/* src/apps-workspace/FVPanels.m:694 */
+/* FVPanels.m:694 */
 "All Applications" = "All Applications";
 
-/* src/apps-workspace/FVPanels.m:706 */
+/* FVPanels.m:706 */
 ".%@ files always open with %@." = ".%@ files always open with %@.";
 
-/* src/apps-workspace/FVPanels.m:708 */
+/* FVPanels.m:708 */
 "No application is saved for .%@ files." = "No application is saved for .%@ files.";
 
-/* src/apps-workspace/FVPanels.m:710 */
+/* FVPanels.m:710 */
 "A file without an extension can’t have a saved application." = "A file without an extension can’t have a saved application.";
 
-/* src/apps-workspace/FVPanels.m:733 */
+/* FVPanels.m:733 */
 "Open With" = "Open With";
 
-/* src/apps-workspace/FVPanels.m:740 */
+/* FVPanels.m:740 */
 "Choose an application to open “%@”." = "Choose an application to open “%@”.";
 
-/* src/apps-workspace/FVPanels.m:774 */
+/* FVPanels.m:774 */
 "Other…" = "Other…";
 
-/* src/apps-workspace/FVPanels.m:777 */
+/* FVPanels.m:777 */
 "Choose an application bundle that isn’t listed" = "Choose an application bundle that isn’t listed";
 
-/* src/apps-workspace/FVPanels.m:785 */
+/* FVPanels.m:785 */
 "Always open .%@ files with this application" = "Always open .%@ files with this application";
 
-/* src/apps-workspace/FVPanels.m:786 */
+/* FVPanels.m:786 */
 "Always open with this application" = "Always open with this application";
 
-/* src/apps-workspace/FVPanels.m:799 */
+/* FVPanels.m:799 */
 "Reset" = "Reset";
 
-/* src/apps-workspace/FVPanels.m:802 */
+/* FVPanels.m:802 */
 "Forget the saved application; Workspace will ask again" = "Forget the saved application; Workspace will ask again";
 
-/* src/apps-workspace/FVPanels.m:807, src/apps-workspace/FVRewind.m:565, src/apps-workspace/FVRewind.m:595, src/apps-workspace/FVRewind.m:1065, src/apps-workspace/FVWindow.m:725, src/apps-workspace/FVWindow.m:3654, src/apps-workspace/FVWindow.m:3684 */
+/* FVPanels.m:807, FVRewind.m:565, FVRewind.m:595, FVRewind.m:1065, FVWindow.m:725, FVWindow.m:3654, FVWindow.m:3684 */
 "Cancel" = "Cancel";
 
-/* src/apps-workspace/FVPanels.m:892 */
+/* FVPanels.m:892 */
 "Choose an Application" = "Choose an Application";
 
-/* src/apps-workspace/FVPanels.m:907 */
+/* FVPanels.m:907 */
 "Chosen" = "Chosen";
 
-/* src/apps-workspace/FVRewind.m:39 */
+/* FVRewind.m:39 */
 "Every 15 minutes" = "Every 15 minutes";
 
-/* src/apps-workspace/FVRewind.m:39 */
+/* FVRewind.m:39 */
 "Every hour" = "Every hour";
 
-/* src/apps-workspace/FVRewind.m:39 */
+/* FVRewind.m:39 */
 "Every day" = "Every day";
 
-/* src/apps-workspace/FVRewind.m:40 */
+/* FVRewind.m:40 */
 "Every week" = "Every week";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "1 week" = "1 week";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "2 weeks" = "2 weeks";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "1 month" = "1 month";
 
-/* src/apps-workspace/FVRewind.m:52 */
+/* FVRewind.m:52 */
 "3 months" = "3 months";
 
-/* src/apps-workspace/FVRewind.m:96 */
+/* FVRewind.m:96 */
 "Today " = "Today ";
 
-/* src/apps-workspace/FVRewind.m:98 */
+/* FVRewind.m:98 */
 "Yesterday " = "Yesterday ";
 
-/* src/apps-workspace/FVRewind.m:138 */
+/* FVRewind.m:138 */
 "today at " = "today at ";
 
-/* src/apps-workspace/FVRewind.m:140 */
+/* FVRewind.m:140 */
 "yesterday at " = "yesterday at ";
 
-/* src/apps-workspace/FVRewind.m:141 */
+/* FVRewind.m:141 */
 "on " = "on ";
 
-/* src/apps-workspace/FVRewind.m:141, src/apps-workspace/FVRewind.m:706, src/apps-workspace/FVRewind.m:1674 */
+/* FVRewind.m:141, FVRewind.m:706, FVRewind.m:1674 */
 " at " = " at ";
 
-/* src/apps-workspace/FVRewind.m:156 */
+/* FVRewind.m:156 */
 "%lu item" = "%lu item";
 
-/* src/apps-workspace/FVRewind.m:242 */
+/* FVRewind.m:242 */
 "Removed since" = "Removed since";
 
-/* src/apps-workspace/FVRewind.m:242 */
+/* FVRewind.m:242 */
 "Changed since" = "Changed since";
 
-/* src/apps-workspace/FVRewind.m:305 */
+/* FVRewind.m:305 */
 "Show only changes" = "Show only changes";
 
-/* src/apps-workspace/FVRewind.m:476 */
+/* FVRewind.m:476 */
 "OLDER ↑" = "OLDER ↑";
 
-/* src/apps-workspace/FVRewind.m:476 */
+/* FVRewind.m:476 */
 "NOW ↓" = "NOW ↓";
 
-/* src/apps-workspace/FVRewind.m:502 */
+/* FVRewind.m:502 */
 "Now" = "Now";
 
-/* src/apps-workspace/FVRewind.m:553 */
+/* FVRewind.m:553 */
 "back to now" = "back to now";
 
-/* src/apps-workspace/FVRewind.m:561 */
+/* FVRewind.m:561 */
 "Restore %@" = "Restore %@";
 
-/* src/apps-workspace/FVRewind.m:562 */
+/* FVRewind.m:562 */
 "1 Item" = "1 Item";
 
-/* src/apps-workspace/FVRewind.m:562 */
+/* FVRewind.m:562 */
 "%lu Items" = "%lu Items";
 
-/* src/apps-workspace/FVRewind.m:678, src/apps-workspace/FVWindow.m:3822 */
+/* FVRewind.m:678, FVWindow.m:3822 */
 "Restore" = "Restore";
 
-/* src/apps-workspace/FVRewind.m:692 */
+/* FVRewind.m:692 */
 "“%@” is in %@ now, too" = "“%@” is in %@ now, too";
 
-/* src/apps-workspace/FVRewind.m:703 */
+/* FVRewind.m:703 */
 "The one in %@ was changed %@. The one you are restoring is from %@." = "The one in %@ was changed %@. The one you are restoring is from %@.";
 
-/* src/apps-workspace/FVRewind.m:705 */
+/* FVRewind.m:705 */
 "since" = "since";
 
-/* src/apps-workspace/FVRewind.m:716 */
+/* FVRewind.m:716 */
 "Do this for every item" = "Do this for every item";
 
-/* src/apps-workspace/FVRewind.m:898 */
+/* FVRewind.m:898 */
 "the server" = "the server";
 
-/* src/apps-workspace/FVRewind.m:898, src/apps-workspace/FVRewind.m:920 */
+/* FVRewind.m:898, FVRewind.m:920 */
 "this computer" = "this computer";
 
-/* src/apps-workspace/FVRewind.m:916 */
+/* FVRewind.m:916 */
 "Your home folder is a plain folder, not a dataset of its own, so it can't have snapshots. Homes made before NextBSD gave each person a dataset need converting on %@ first." = "Your home folder is a plain folder, not a dataset of its own, so it can't have snapshots. Homes made before NextBSD gave each person a dataset need converting on %@ first.";
 
-/* src/apps-workspace/FVRewind.m:920 */
+/* FVRewind.m:920 */
 "the directory server" = "the directory server";
 
-/* src/apps-workspace/FVRewind.m:992, src/apps-workspace/FVRewind.m:1122, src/apps-workspace/FVRewind.m:1165, src/apps-workspace/FVRewind.m:1193, src/apps-workspace/FVWindow.m:1505 */
+/* FVRewind.m:992, FVRewind.m:1122, FVRewind.m:1165, FVRewind.m:1193, FVWindow.m:1505 */
 "Snapshots" = "Snapshots";
 
-/* src/apps-workspace/FVRewind.m:995 */
+/* FVRewind.m:995 */
 "Snapshots of %@'s home" = "Snapshots of %@'s home";
 
-/* src/apps-workspace/FVRewind.m:1002 */
+/* FVRewind.m:1000 */
+"Snapshots:" = "Snapshots:";
+
+/* FVRewind.m:1002 */
 "On" = "On";
 
-/* src/apps-workspace/FVRewind.m:1013 */
+/* FVRewind.m:1013 */
 "How often:" = "How often:";
 
-/* src/apps-workspace/FVRewind.m:1027 */
+/* FVRewind.m:1027 */
 "Keep for:" = "Keep for:";
 
-/* src/apps-workspace/FVRewind.m:1032 */
+/* FVRewind.m:1032 */
 "Older snapshots are removed automatically." = "Older snapshots are removed automatically.";
 
-/* src/apps-workspace/FVRewind.m:1038 */
+/* FVRewind.m:1038 */
 "After 2 days, keep one a day" = "After 2 days, keep one a day";
 
-/* src/apps-workspace/FVRewind.m:1041 */
+/* FVRewind.m:1041 */
 "Take one before each system update" = "Take one before each system update";
 
-/* src/apps-workspace/FVRewind.m:1044 */
+/* FVRewind.m:1044 */
 "When space runs low, remove the oldest" = "When space runs low, remove the oldest";
 
-/* src/apps-workspace/FVRewind.m:1047 */
+/* FVRewind.m:1047 */
 "Snapshots are kept on %@, in your home folder's dataset." = "Snapshots are kept on %@, in your home folder's dataset.";
 
-/* src/apps-workspace/FVRewind.m:1057 */
+/* FVRewind.m:1057 */
 "Take Snapshot Now" = "Take Snapshot Now";
 
-/* src/apps-workspace/FVRewind.m:1072 */
+/* FVRewind.m:1072 */
 "Save Schedule" = "Save Schedule";
 
-/* src/apps-workspace/FVRewind.m:1090, src/apps-workspace/FVRewind.m:1199, src/apps-workspace/FVRewind.m:1220 */
+/* FVRewind.m:1090, FVRewind.m:1199, FVRewind.m:1220 */
 "Status" = "Status";
 
-/* src/apps-workspace/FVRewind.m:1094 */
+/* FVRewind.m:1094 */
 "Off" = "Off";
 
-/* src/apps-workspace/FVRewind.m:1100 */
+/* FVRewind.m:1100 */
 "%d kept · %.1f MB%@" = "%d kept · %.1f MB%@";
 
-/* src/apps-workspace/FVRewind.m:1101 */
+/* FVRewind.m:1101 */
 " · latest " = " · latest ";
 
-/* src/apps-workspace/FVRewind.m:1126 */
+/* FVRewind.m:1126 */
 "Schedule" = "Schedule";
 
-/* src/apps-workspace/FVRewind.m:1165 */
+/* FVRewind.m:1165 */
 "The schedule couldn't be saved in %@." = "The schedule couldn't be saved in %@.";
 
-/* src/apps-workspace/FVRewind.m:1170 */
+/* FVRewind.m:1170 */
 "Snapshot schedule saved." = "Snapshot schedule saved.";
 
-/* src/apps-workspace/FVRewind.m:1171 */
+/* FVRewind.m:1171 */
 "Scheduled snapshots are off." = "Scheduled snapshots are off.";
 
-/* src/apps-workspace/FVRewind.m:1193 */
+/* FVRewind.m:1193 */
 "A snapshot couldn't be asked for in %@." = "A snapshot couldn't be asked for in %@.";
 
-/* src/apps-workspace/FVRewind.m:1204 */
+/* FVRewind.m:1204 */
 "Taking a snapshot of your home folder… it appears in Rewind in under a minute." = "Taking a snapshot of your home folder… it appears in Rewind in under a minute.";
 
-/* src/apps-workspace/FVRewind.m:1245 */
+/* FVRewind.m:1245 */
 "No snapshot yet: %@ hasn't taken it. It appears in Rewind once it's taken." = "No snapshot yet: %@ hasn't taken it. It appears in Rewind once it's taken.";
 
-/* src/apps-workspace/FVRewind.m:1261 */
+/* FVRewind.m:1261 */
 "Snapshot taken: %@. %lu %@, %@." = "Snapshot taken: %@. %lu %@, %@.";
 
-/* src/apps-workspace/FVRewind.m:1264 */
+/* FVRewind.m:1264 */
 "snapshot" = "snapshot";
 
-/* src/apps-workspace/FVRewind.m:1264 */
+/* FVRewind.m:1264 */
 "snapshots" = "snapshots";
 
-/* src/apps-workspace/FVRewind.m:1453 */
+/* FVRewind.m:1453 */
 "Rewind shows earlier versions of folders in your home folder." = "Rewind shows earlier versions of folders in your home folder.";
 
-/* src/apps-workspace/FVRewind.m:1461 */
+/* FVRewind.m:1461 */
 "There are no snapshots of your home folder yet. Use Snapshots to turn them on, or to take one now." = "There are no snapshots of your home folder yet. Use Snapshots to turn them on, or to take one now.";
 
-/* src/apps-workspace/FVRewind.m:1519, src/apps-workspace/FVWindow.m:1924 */
+/* FVRewind.m:1519, FVWindow.m:1924 */
 "File Viewer" = "File Viewer";
 
-/* src/apps-workspace/FVRewind.m:1672 */
+/* FVRewind.m:1672 */
 "%@ as they were on %@ · %lu removed since, %lu changed since" = "%@ as they were on %@ · %lu removed since, %lu changed since";
 
-/* src/apps-workspace/FVRewind.m:1740 */
+/* FVRewind.m:1740 */
 "Restored %@." = "Restored %@.";
 
-/* src/apps-workspace/FVWindow.m:699 */
+/* FVWindow.m:699 */
 "Go to Folder" = "Go to Folder";
 
-/* src/apps-workspace/FVWindow.m:702 */
+/* FVWindow.m:702 */
 "Go to the folder:" = "Go to the folder:";
 
-/* src/apps-workspace/FVWindow.m:797, src/apps-workspace/FVWindow.m:859 */
+/* FVWindow.m:797, FVWindow.m:859 */
 "The folder “%@” can’t be found." = "The folder “%@” can’t be found.";
 
-/* src/apps-workspace/FVWindow.m:801 */
+/* FVWindow.m:801 */
 "No folder in “%@” starts with “%@”." = "No folder in “%@” starts with “%@”.";
 
-/* src/apps-workspace/FVWindow.m:820 */
+/* FVWindow.m:820 */
 "%@ and %lu more" = "%@ and %lu more";
 
-/* src/apps-workspace/FVWindow.m:867 */
+/* FVWindow.m:867 */
 "“%@” is a file, not a folder." = "“%@” is a file, not a folder.";
 
-/* src/apps-workspace/FVWindow.m:959 */
+/* FVWindow.m:959 */
 "Volume" = "Volume";
 
-/* src/apps-workspace/FVWindow.m:960 */
+/* FVWindow.m:960 */
 "Open in New Window" = "Open in New Window";
 
-/* src/apps-workspace/FVWindow.m:979, src/apps-workspace/FVWindow.m:1854, src/apps-workspace/FVWindow.m:2591 */
+/* FVWindow.m:979, FVWindow.m:1854, FVWindow.m:2591 */
 "Favorites" = "Favorites";
 
-/* src/apps-workspace/FVWindow.m:980, src/apps-workspace/FVWindow.m:2594 */
+/* FVWindow.m:980, FVWindow.m:2594 */
 "Remove from Favorites" = "Remove from Favorites";
 
-/* src/apps-workspace/FVWindow.m:1497 */
+/* FVWindow.m:1497 */
 "Up" = "Up";
 
-/* src/apps-workspace/FVWindow.m:1516 */
+/* FVWindow.m:1516 */
 "Type part of a name. Escape clears the search." = "Type part of a name. Escape clears the search.";
 
-/* src/apps-workspace/FVWindow.m:1521 */
+/* FVWindow.m:1521 */
 "This Folder" = "This Folder";
 
-/* src/apps-workspace/FVWindow.m:1522 */
+/* FVWindow.m:1522 */
 "Subfolders" = "Subfolders";
 
-/* src/apps-workspace/FVWindow.m:1523 */
+/* FVWindow.m:1523 */
 "Search only this folder, or this folder and all its subfolders" = "Search only this folder, or this folder and all its subfolders";
 
-/* src/apps-workspace/FVWindow.m:1565 */
+/* FVWindow.m:1565 */
 "Size (bytes)" = "Size (bytes)";
 
-/* src/apps-workspace/FVWindow.m:1618 */
+/* FVWindow.m:1618 */
 "Locations" = "Locations";
 
-/* src/apps-workspace/FVWindow.m:1637, src/apps-workspace/FVWindow.m:2143, src/apps-workspace/FVWindow.m:2904 */
+/* FVWindow.m:1637, FVWindow.m:2143, FVWindow.m:2904 */
 "Loading…" = "Loading…";
 
-/* src/apps-workspace/FVWindow.m:1827 */
+/* FVWindow.m:1827 */
 "Network User" = "Network User";
 
-/* src/apps-workspace/FVWindow.m:1827 */
+/* FVWindow.m:1827 */
 "Local User" = "Local User";
 
-/* src/apps-workspace/FVWindow.m:1829, src/apps-workspace/FVWindow.m:1830 */
+/* FVWindow.m:1829, FVWindow.m:1830 */
 "Volumes" = "Volumes";
 
-/* src/apps-workspace/FVWindow.m:1855 */
+/* FVWindow.m:1855 */
 "Domains" = "Domains";
 
-/* src/apps-workspace/FVWindow.m:1927 */
+/* FVWindow.m:1927 */
 "Last Accessed" = "Last Accessed";
 
-/* src/apps-workspace/FVWindow.m:1930, src/apps-workspace/FVWindow.m:2258 */
+/* FVWindow.m:1930, FVWindow.m:2258 */
 "Recents" = "Recents";
 
-/* src/apps-workspace/FVWindow.m:2142 */
+/* FVWindow.m:2142 */
 "Searching filenames beneath " = "Searching filenames beneath ";
 
-/* src/apps-workspace/FVWindow.m:2193 */
+/* FVWindow.m:2193 */
 "%lu items%@%@" = "%lu items%@%@";
 
-/* src/apps-workspace/FVWindow.m:2194 */
+/* FVWindow.m:2194 */
 " • loading" = " • loading";
 
-/* src/apps-workspace/FVWindow.m:2262 */
+/* FVWindow.m:2262 */
 "Trash" = "Trash";
 
-/* src/apps-workspace/FVWindow.m:2513 */
+/* FVWindow.m:2513 */
 "Can’t Open" = "Can’t Open";
 
-/* src/apps-workspace/FVWindow.m:2514 */
+/* FVWindow.m:2514 */
 "“%@” can’t be opened because it no longer exists." = "“%@” can’t be opened because it no longer exists.";
 
-/* src/apps-workspace/FVWindow.m:2560 */
+/* FVWindow.m:2560 */
 "Opening %@…" = "Opening %@…";
 
-/* src/apps-workspace/FVWindow.m:2578 */
+/* FVWindow.m:2578 */
 "Cannot open %@ with %@." = "Cannot open %@ with %@.";
 
-/* src/apps-workspace/FVWindow.m:2592 */
+/* FVWindow.m:2592 */
 "“%@” can’t be found." = "“%@” can’t be found.";
 
-/* src/apps-workspace/FVWindow.m:2593 */
+/* FVWindow.m:2593 */
 "The folder was moved or deleted, or is on a disk that isn’t connected." = "The folder was moved or deleted, or is on a disk that isn’t connected.";
 
-/* src/apps-workspace/FVWindow.m:2869 */
+/* FVWindow.m:2869 */
 "%lu items • %lu selected%@%@" = "%lu items • %lu selected%@%@";
 
-/* src/apps-workspace/FVWindow.m:2873 */
+/* FVWindow.m:2873 */
 " • Search root: " = " • Search root: ";
 
-/* src/apps-workspace/FVWindow.m:2898 */
+/* FVWindow.m:2898 */
 "Waiting for input…" = "Waiting for input…";
 
-/* src/apps-workspace/FVWindow.m:2900 */
+/* FVWindow.m:2900 */
 "Launching application…" = "Launching application…";
 
-/* src/apps-workspace/FVWindow.m:2902 */
+/* FVWindow.m:2902 */
 "Working…" = "Working…";
 
-/* src/apps-workspace/FVWindow.m:2904 */
+/* FVWindow.m:2904 */
 "Searching…" = "Searching…";
 
-/* src/apps-workspace/FVWindow.m:2906 */
+/* FVWindow.m:2906 */
 "Generating thumbnails…" = "Generating thumbnails…";
 
-/* src/apps-workspace/FVWindow.m:3212 */
+/* FVWindow.m:3212 */
 "A name can’t be empty, contain “/”, or be “.” or “..”." = "A name can’t be empty, contain “/”, or be “.” or “..”.";
 
-/* src/apps-workspace/FVWindow.m:3216 */
+/* FVWindow.m:3216 */
 "The name “%@” is already taken. Choose a different name." = "The name “%@” is already taken. Choose a different name.";
 
-/* src/apps-workspace/FVWindow.m:3219 */
+/* FVWindow.m:3219 */
 "Wait for the current operation to finish, then press Return again." = "Wait for the current operation to finish, then press Return again.";
 
-/* src/apps-workspace/FVWindow.m:3471 */
+/* FVWindow.m:3471 */
 " alias" = " alias";
 
-/* src/apps-workspace/FVWindow.m:3480 */
+/* FVWindow.m:3480 */
 "Can’t Make Alias" = "Can’t Make Alias";
 
-/* src/apps-workspace/FVWindow.m:3481 */
+/* FVWindow.m:3481 */
 "An alias of “%@” can’t be made here: %s." = "An alias of “%@” can’t be made here: %s.";
 
-/* src/apps-workspace/FVWindow.m:3549 */
+/* FVWindow.m:3549 */
 "Cut: files remain in place until a successful Paste move" = "Cut: files remain in place until a successful Paste move";
 
-/* src/apps-workspace/FVWindow.m:3592 */
+/* FVWindow.m:3592 */
 "Move To" = "Move To";
 
-/* src/apps-workspace/FVWindow.m:3637, src/apps-workspace/FVWindow.m:3684 */
+/* FVWindow.m:3594 */
+"Folder:" = "Folder:";
+
+/* FVWindow.m:3637, FVWindow.m:3684 */
 "This can’t be undone." = "This can’t be undone.";
 
-/* src/apps-workspace/FVWindow.m:3639 */
+/* FVWindow.m:3639 */
 "Delete “%@” permanently?" = "Delete “%@” permanently?";
 
-/* src/apps-workspace/FVWindow.m:3643 */
+/* FVWindow.m:3643 */
 "Delete %lu items permanently?" = "Delete %lu items permanently?";
 
-/* src/apps-workspace/FVWindow.m:3649, src/apps-workspace/FVWindow.m:3851 */
+/* FVWindow.m:3649, FVWindow.m:3851 */
 "and %lu more" = "and %lu more";
 
-/* src/apps-workspace/FVWindow.m:3654, src/apps-workspace/FVWindow.m:3823 */
+/* FVWindow.m:3654, FVWindow.m:3823 */
 "Delete Permanently" = "Delete Permanently";
 
-/* src/apps-workspace/FVWindow.m:3654 */
+/* FVWindow.m:3654 */
 "Delete" = "Delete";
 
-/* src/apps-workspace/FVWindow.m:3679 */
+/* FVWindow.m:3679 */
 "Delete “%@” in the Trash permanently?" = "Delete “%@” in the Trash permanently?";
 
-/* src/apps-workspace/FVWindow.m:3681 */
+/* FVWindow.m:3681 */
 "Delete the %lu items in the Trash permanently?" = "Delete the %lu items in the Trash permanently?";
 
-/* src/apps-workspace/FVWindow.m:3684, src/apps-workspace/FVWindow.m:3684 */
+/* FVWindow.m:3684, FVWindow.m:3684 */
 "Empty Trash" = "Empty Trash";
 
-/* src/apps-workspace/FVWindow.m:3704 */
+/* FVWindow.m:3704 */
 "Can’t Paste" = "Can’t Paste";
 
-/* src/apps-workspace/FVWindow.m:3704 */
+/* FVWindow.m:3704 */
 "The copied items can’t be pasted here." = "The copied items can’t be pasted here.";
 
-/* src/apps-workspace/FVWindow.m:3714 */
+/* FVWindow.m:3714 */
 "Copying…" = "Copying…";
 
-/* src/apps-workspace/FVWindow.m:3714 */
+/* FVWindow.m:3714 */
 "Moving…" = "Moving…";
 
-/* src/apps-workspace/FVWindow.m:3714 */
+/* FVWindow.m:3714 */
 "Deleting…" = "Deleting…";
 
-/* src/apps-workspace/FVWindow.m:3715 */
+/* FVWindow.m:3715 */
 "Restoring…" = "Restoring…";
 
-/* src/apps-workspace/FVWindow.m:3716 */
+/* FVWindow.m:3716 */
 "Duplicating…" = "Duplicating…";
 
-/* src/apps-workspace/FVWindow.m:3717 */
+/* FVWindow.m:3717 */
 "Moving to Trash…" = "Moving to Trash…";
 
-/* src/apps-workspace/FVWindow.m:3717 */
+/* FVWindow.m:3717 */
 "Renaming…" = "Renaming…";
 
-/* src/apps-workspace/FVWindow.m:3718 */
+/* FVWindow.m:3718 */
 "Creating folder…" = "Creating folder…";
 
-/* src/apps-workspace/FVWindow.m:3745 */
+/* FVWindow.m:3745 */
 "Counting “%@”…" = "Counting “%@”…";
 
-/* src/apps-workspace/FVWindow.m:3748 */
+/* FVWindow.m:3748 */
 "%@ “%@” (%lu of %lu)…" = "%@ “%@” (%lu of %lu)…";
 
-/* src/apps-workspace/FVWindow.m:3764 */
+/* FVWindow.m:3764 */
 "Stopping; items already finished stay where they are." = "Stopping; items already finished stay where they are.";
 
-/* src/apps-workspace/FVWindow.m:3817 */
+/* FVWindow.m:3817 */
 "copied" = "copied";
 
-/* src/apps-workspace/FVWindow.m:3817 */
+/* FVWindow.m:3817 */
 "moved" = "moved";
 
-/* src/apps-workspace/FVWindow.m:3817 */
+/* FVWindow.m:3817 */
 "duplicated" = "duplicated";
 
-/* src/apps-workspace/FVWindow.m:3818 */
+/* FVWindow.m:3818 */
 "restored" = "restored";
 
-/* src/apps-workspace/FVWindow.m:3819 */
+/* FVWindow.m:3819 */
 "moved to the Trash" = "moved to the Trash";
 
-/* src/apps-workspace/FVWindow.m:3819 */
+/* FVWindow.m:3819 */
 "deleted" = "deleted";
 
-/* src/apps-workspace/FVWindow.m:3819 */
+/* FVWindow.m:3819 */
 "renamed" = "renamed";
 
-/* src/apps-workspace/FVWindow.m:3820 */
+/* FVWindow.m:3820 */
 "created" = "created";
 
-/* src/apps-workspace/FVWindow.m:3820 */
+/* FVWindow.m:3820 */
 "put back" = "put back";
 
-/* src/apps-workspace/FVWindow.m:3824 */
+/* FVWindow.m:3824 */
 "Undo" = "Undo";
 
-/* src/apps-workspace/FVWindow.m:3825 */
+/* FVWindow.m:3825 */
 "handled" = "handled";
 
-/* src/apps-workspace/FVWindow.m:3832 */
+/* FVWindow.m:3832 */
 "“%@” couldn’t be %@." = "“%@” couldn’t be %@.";
 
-/* src/apps-workspace/FVWindow.m:3839 */
+/* FVWindow.m:3839 */
 "%lu items couldn’t be %@." = "%lu items couldn’t be %@.";
 
-/* src/apps-workspace/FVWindow.m:3855 */
+/* FVWindow.m:3855 */
 "Finished, with something to check." = "Finished, with something to check.";
 
-/* src/apps-workspace/FVWindow.m:3897 */
+/* FVWindow.m:3897 */
 "Undoing…" = "Undoing…";
 
-/* src/apps-workspace/FVWindow.m:3916 */
+/* FVWindow.m:3916 */
 "Stopped loading." = "Stopped loading.";
 
-/* src/apps-workspace/FVWindow.m:4352 */
+/* FVWindow.m:4352 */
 " • %.1f GiB available" = " • %.1f GiB available";
 

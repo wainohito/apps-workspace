@@ -3591,7 +3591,7 @@ FVThumbnailKey (NSString *file)
   NSOpenPanel *chooser = [NSOpenPanel openPanel];
   [chooser setTitle:NSLocalizedString(@"Move To", nil)];
   /* GNUstep's prompt labels the path field; name the OK button "Move". */
-  [chooser setNameFieldLabel:@"Folder:"];
+  [chooser setNameFieldLabel:NSLocalizedString(@"Folder:", nil)];
   @try
     {
       [[chooser valueForKey:@"_okButton"] setTitle:NSLocalizedString(@"Move", nil)];

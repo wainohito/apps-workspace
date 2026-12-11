@@ -997,7 +997,7 @@ FVRewindCheckbox (NSView *view, NSRect frame, NSString *title)
   [v addSubview:title];
   top += FVFieldHeight + FVGroupGap;
   [v addSubview:FVRewindLabel (FVRectFromTop (height, FVMargin, top, labelWidth, FVFieldHeight),
-                               @"Snapshots:")];
+                               NSLocalizedString(@"Snapshots:", nil))];
   enabledBox = FVRewindCheckbox (v, FVRectFromTop (height, x, top + 2, 60, FVCheckHeight),
                                  NSLocalizedString(@"On", nil));
   [enabledBox setTarget:self];

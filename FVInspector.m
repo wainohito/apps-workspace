@@ -205,7 +205,7 @@ FVInspectorRect (CGFloat x, CGFloat top, CGFloat width, CGFloat height)
   top += 20 + FVLabelGap;
   NSTextField *ownerLabel = FVInspectorLabel (content,
                                               FVInspectorRect (labelX, top + 1, labelWidth, 20),
-                                              @"Owner:", YES);
+                                              NSLocalizedString(@"Owner:", nil), YES);
   [ownerLabel setAlignment:NSRightTextAlignment];
   [ownerLabel setTextColor:color];
   ownerPopUp = [[NSPopUpButton alloc]
@@ -216,7 +216,7 @@ FVInspectorRect (CGFloat x, CGFloat top, CGFloat width, CGFloat height)
   top += FVFieldHeight + FVStackGap;
   NSTextField *groupLabel = FVInspectorLabel (content,
                                               FVInspectorRect (labelX, top + 1, labelWidth, 20),
-                                              @"Group:", YES);
+                                              NSLocalizedString(@"Group:", nil), YES);
   [groupLabel setAlignment:NSRightTextAlignment];
   [groupLabel setTextColor:color];
   groupPopUp = [[NSPopUpButton alloc]
