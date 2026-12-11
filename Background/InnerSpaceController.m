@@ -298,7 +298,7 @@ closeSaverWindow(NSWindow *window)
 					backing: NSBackingStoreBuffered
 					  defer: YES];
   [window setReleasedWhenClosed: NO];
-  [window setTitle: @"Background Options"];
+  [window setTitle: NSLocalizedString(@"Background Options", nil)];
   controlsView = [[NSBox alloc] initWithFrame:
 		    NSMakeRect(ISOptionsSideMargin, ISOptionsBottomMargin,
 			       ISOptionsBoxWidth, ISOptionsBoxHeight)];
@@ -306,7 +306,7 @@ closeSaverWindow(NSWindow *window)
   [controlsView setAutoresizingMask: NSViewWidthSizable | NSViewHeightSizable];
   [[window contentView] addSubview: controlsView];
   none = [[NSTextField alloc] initWithFrame: NSMakeRect(0, 0, 380, 24)];
-  [none setStringValue: @"This background has no options."];
+  [none setStringValue: NSLocalizedString(@"This background has no options.", nil)];
   [none setEditable: NO];
   [none setSelectable: NO];
   [none setBordered: NO];
@@ -368,7 +368,7 @@ closeSaverWindow(NSWindow *window)
 
 - (void) showOptions: (NSNotification *)notification
 {
-  [window setTitle: [NSString stringWithFormat: @"%@ Options",
+  [window setTitle: [NSString stringWithFormat: NSLocalizedString(@"%@ Options", nil),
 			      currentModuleName]];
   [window center];
   [NSApp unhideWithoutActivation];
@@ -1112,7 +1112,7 @@ closeSaverWindow(NSWindow *window)
 - (NSString*) browser: (NSBrowser*)sender titleOfColumn: (int)column
 {
   NSLog(@"Delegate called....");
-  return @"Modules";
+  return NSLocalizedString(@"Modules", nil);
 }
 
 - (void) browser: (NSBrowser *)sender 
